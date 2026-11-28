@@ -6,22 +6,23 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "74.25%",
-    "uptimeWeek": "73.27%",
-    "uptimeMonth": "93.85%",
-    "uptimeYear": "99.49%",
+    "uptimeDay": "74.71%",
+    "uptimeWeek": "72.80%",
+    "uptimeMonth": "93.74%",
+    "uptimeYear": "99.48%",
     "time": 1038,
-    "timeDay": 1023,
-    "timeWeek": 1024,
+    "timeDay": 1024,
+    "timeWeek": 1023,
     "timeMonth": 1032,
     "timeYear": 1045,
     "dailyMinutesDown": {
-      "2026-11-23": 419,
+      "2026-11-23": 445,
+      "2026-11-22": 28,
       "2026-11-24": 522,
       "2026-11-25": 470,
       "2026-11-26": 473,
       "2026-11-27": 435,
-      "2026-11-28": 372
+      "2026-11-28": 365
     }
   },
   {
@@ -482,15 +483,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "87.14%",
-    "uptimeWeek": "76.14%",
-    "uptimeMonth": "94.38%",
+    "uptimeDay": "87.46%",
+    "uptimeWeek": "76.19%",
+    "uptimeMonth": "94.39%",
     "uptimeYear": "99.53%",
     "time": 1060,
-    "timeDay": 1016,
-    "timeWeek": 1042,
+    "timeDay": 1014,
+    "timeWeek": 1041,
     "timeMonth": 1042,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -501,7 +502,7 @@
       "2026-11-25": 473,
       "2026-11-26": 370,
       "2026-11-27": 389,
-      "2026-11-28": 175
+      "2026-11-28": 171
     }
   },
   {
@@ -1283,9 +1284,9 @@
     "slug": "secret-cinema",
     "status": "up",
     "uptime": "99.00%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.44%",
-    "uptimeMonth": "84.47%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "84.51%",
     "uptimeYear": "96.07%",
     "time": 951,
     "timeDay": 9050,
@@ -1293,7 +1294,7 @@
     "timeMonth": 1102,
     "timeYear": 974,
     "dailyMinutesDown": {
-      "2026-08-08": 15,
+      "2026-08-08": 31,
       "2026-08-09": 36,
       "2026-08-13": 56,
       "2026-08-14": 23,
@@ -1359,8 +1360,7 @@
       "2026-11-19": 18,
       "2026-11-20": 18,
       "2026-11-23": 36,
-      "2026-11-26": 16,
-      "2026-11-28": 4
+      "2026-11-26": 16
     }
   },
   {
