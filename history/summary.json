@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "74.07%",
-    "uptimeWeek": "73.25%",
-    "uptimeMonth": "93.84%",
+    "uptimeDay": "74.51%",
+    "uptimeWeek": "73.31%",
+    "uptimeMonth": "93.86%",
     "uptimeYear": "99.49%",
     "time": 1038,
-    "timeDay": 1023,
+    "timeDay": 1024,
     "timeWeek": 1024,
     "timeMonth": 1032,
     "timeYear": 1045,
@@ -21,7 +21,7 @@
       "2026-11-25": 470,
       "2026-11-26": 473,
       "2026-11-27": 435,
-      "2026-11-28": 374
+      "2026-11-28": 368
     }
   },
   {
@@ -38,7 +38,7 @@
     "time": 3751,
     "timeDay": 575,
     "timeWeek": 1770,
-    "timeMonth": 2643,
+    "timeMonth": 2660,
     "timeYear": 3901,
     "dailyMinutesDown": {
       "2025-12-03": 40,
@@ -141,7 +141,7 @@
     "time": 1776,
     "timeDay": 475,
     "timeWeek": 447,
-    "timeMonth": 718,
+    "timeMonth": 719,
     "timeYear": 1640,
     "dailyMinutesDown": {
       "2026-01-30": 81,
@@ -179,7 +179,7 @@
     "time": 1133,
     "timeDay": 507,
     "timeWeek": 1584,
-    "timeMonth": 1223,
+    "timeMonth": 1227,
     "timeYear": 1182,
     "dailyMinutesDown": {
       "2025-12-04": 147,
@@ -273,7 +273,7 @@
     "time": 1444,
     "timeDay": 839,
     "timeWeek": 545,
-    "timeMonth": 1469,
+    "timeMonth": 1484,
     "timeYear": 1328,
     "dailyMinutesDown": {
       "2025-12-05": 250,
@@ -331,7 +331,7 @@
     "time": 1846,
     "timeDay": 393,
     "timeWeek": 659,
-    "timeMonth": 2884,
+    "timeMonth": 2929,
     "timeYear": 2206,
     "dailyMinutesDown": {
       "2025-12-03": 17,
@@ -380,7 +380,7 @@
     "time": 346,
     "timeDay": 129,
     "timeWeek": 950,
-    "timeMonth": 520,
+    "timeMonth": 527,
     "timeYear": 364,
     "dailyMinutesDown": {
       "2025-12-29": 155,
@@ -482,11 +482,11 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "86.95%",
-    "uptimeWeek": "76.11%",
-    "uptimeMonth": "94.38%",
+    "uptimeDay": "87.33%",
+    "uptimeWeek": "76.17%",
+    "uptimeMonth": "94.39%",
     "uptimeYear": "99.53%",
     "time": 1060,
     "timeDay": 1016,
@@ -501,7 +501,7 @@
       "2026-11-25": 473,
       "2026-11-26": 370,
       "2026-11-27": 389,
-      "2026-11-28": 178
+      "2026-11-28": 172
     }
   },
   {
@@ -814,9 +814,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "94.15%",
-    "uptimeWeek": "94.41%",
-    "uptimeMonth": "96.58%",
+    "uptimeDay": "94.75%",
+    "uptimeWeek": "94.50%",
+    "uptimeMonth": "96.60%",
     "uptimeYear": "99.60%",
     "time": 948,
     "timeDay": 961,
@@ -824,7 +824,7 @@
     "timeMonth": 977,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-10-16": 21,
+      "2026-10-16": 37,
       "2026-10-17": 24,
       "2026-10-18": 17,
       "2026-10-19": 35,
@@ -859,7 +859,7 @@
       "2026-11-25": 113,
       "2026-11-26": 54,
       "2026-11-27": 138,
-      "2026-11-28": 84
+      "2026-11-28": 75
     }
   },
   {
@@ -1281,19 +1281,19 @@
     "url": "$SC",
     "icon": "$SC_ICON",
     "slug": "secret-cinema",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.48%",
-    "uptimeMonth": "84.45%",
-    "uptimeYear": "96.07%",
-    "time": 921,
-    "timeDay": 870,
-    "timeWeek": 877,
-    "timeMonth": 965,
-    "timeYear": 941,
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.46%",
+    "uptimeMonth": "84.47%",
+    "uptimeYear": "96.08%",
+    "time": 951,
+    "timeDay": 10456,
+    "timeWeek": 2732,
+    "timeMonth": 1104,
+    "timeYear": 974,
     "dailyMinutesDown": {
-      "2026-08-08": 31,
+      "2026-08-08": 15,
       "2026-08-09": 36,
       "2026-08-13": 56,
       "2026-08-14": 23,
@@ -1359,7 +1359,8 @@
       "2026-11-19": 18,
       "2026-11-20": 18,
       "2026-11-23": 36,
-      "2026-11-26": 16
+      "2026-11-26": 16,
+      "2026-11-28": 3
     }
   },
   {
