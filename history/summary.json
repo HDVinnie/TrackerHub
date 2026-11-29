@@ -4,16 +4,16 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "72.62%",
-    "uptimeWeek": "73.07%",
-    "uptimeMonth": "93.80%",
+    "uptimeDay": "73.00%",
+    "uptimeWeek": "73.12%",
+    "uptimeMonth": "93.82%",
     "uptimeYear": "99.48%",
     "time": 1038,
     "timeDay": 1029,
-    "timeWeek": 1023,
-    "timeMonth": 1032,
+    "timeWeek": 1024,
+    "timeMonth": 1033,
     "timeYear": 1045,
     "dailyMinutesDown": {
       "2026-11-23": 364,
@@ -22,7 +22,7 @@
       "2026-11-26": 473,
       "2026-11-27": 435,
       "2026-11-28": 369,
-      "2026-11-29": 78
+      "2026-11-29": 73
     }
   },
   {
@@ -179,7 +179,7 @@
     "uptimeYear": "97.25%",
     "time": 1133,
     "timeDay": 507,
-    "timeWeek": 1584,
+    "timeWeek": 1647,
     "timeMonth": 1231,
     "timeYear": 1182,
     "dailyMinutesDown": {
@@ -482,19 +482,19 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "89.70%",
-    "uptimeWeek": "76.27%",
-    "uptimeMonth": "94.28%",
-    "uptimeYear": "99.52%",
+    "uptimeDay": "89.61%",
+    "uptimeWeek": "76.25%",
+    "uptimeMonth": "94.33%",
+    "uptimeYear": "99.53%",
     "time": 1060,
-    "timeDay": 1024,
-    "timeWeek": 1041,
+    "timeDay": 1028,
+    "timeWeek": 1042,
     "timeMonth": 1042,
     "timeYear": 1052,
     "dailyMinutesDown": {
-      "2026-11-21": 59,
+      "2026-11-21": 39,
       "2026-11-22": 329,
       "2026-11-23": 389,
       "2026-11-24": 280,
@@ -502,7 +502,7 @@
       "2026-11-26": 370,
       "2026-11-27": 389,
       "2026-11-28": 173,
-      "2026-11-29": 45
+      "2026-11-29": 46
     }
   },
   {
@@ -1285,7 +1285,7 @@
     "uptime": "99.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.48%",
-    "uptimeMonth": "84.96%",
+    "uptimeMonth": "85.03%",
     "uptimeYear": "96.07%",
     "time": 951,
     "timeDay": 9050,
