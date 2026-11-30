@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "73.29%",
-    "uptimeWeek": "74.03%",
-    "uptimeMonth": "94.02%",
+    "uptimeDay": "74.07%",
+    "uptimeWeek": "74.14%",
+    "uptimeMonth": "94.05%",
     "uptimeYear": "99.50%",
     "time": 1038,
-    "timeDay": 1012,
+    "timeDay": 1014,
     "timeWeek": 1021,
     "timeMonth": 1031,
     "timeYear": 1045,
@@ -22,7 +22,7 @@
       "2026-11-27": 435,
       "2026-11-28": 369,
       "2026-11-29": 394,
-      "2026-11-30": 62
+      "2026-11-30": 51
     }
   },
   {
@@ -172,10 +172,10 @@
     "icon": "$ATH_ICON",
     "slug": "anthelion",
     "status": "up",
-    "uptime": "99.34%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.39%",
+    "uptime": "99.33%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.41%",
     "uptimeYear": "97.25%",
     "time": 1132,
     "timeDay": 801,
@@ -257,8 +257,7 @@
       "2026-11-01": 20,
       "2026-11-05": 16,
       "2026-11-12": 175,
-      "2026-11-23": 18,
-      "2026-11-30": 6
+      "2026-11-23": 18
     }
   },
   {
@@ -483,14 +482,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "80.26%",
-    "uptimeWeek": "76.72%",
-    "uptimeMonth": "94.28%",
+    "uptimeDay": "80.97%",
+    "uptimeWeek": "76.83%",
+    "uptimeMonth": "94.30%",
     "uptimeYear": "99.52%",
     "time": 1060,
-    "timeDay": 1046,
+    "timeDay": 1047,
     "timeWeek": 1044,
     "timeMonth": 1042,
     "timeYear": 1052,
@@ -503,7 +502,7 @@
       "2026-11-27": 389,
       "2026-11-28": 173,
       "2026-11-29": 291,
-      "2026-11-30": 38
+      "2026-11-30": 28
     }
   },
   {
@@ -1286,7 +1285,7 @@
     "uptime": "99.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.48%",
-    "uptimeMonth": "88.14%",
+    "uptimeMonth": "88.21%",
     "uptimeYear": "96.07%",
     "time": 951,
     "timeDay": 892,
