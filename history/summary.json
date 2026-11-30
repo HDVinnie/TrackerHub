@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "70.79%",
-    "uptimeWeek": "73.67%",
-    "uptimeMonth": "93.94%",
-    "uptimeYear": "99.50%",
+    "uptimeDay": "69.98%",
+    "uptimeWeek": "73.56%",
+    "uptimeMonth": "93.92%",
+    "uptimeYear": "99.49%",
     "time": 1038,
-    "timeDay": 1014,
-    "timeWeek": 1022,
+    "timeDay": 1013,
+    "timeWeek": 1021,
     "timeMonth": 1031,
     "timeYear": 1045,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-11-27": 435,
       "2026-11-28": 369,
       "2026-11-29": 394,
-      "2026-11-30": 98
+      "2026-11-30": 110
     }
   },
   {
@@ -489,7 +489,7 @@
     "uptimeMonth": "94.20%",
     "uptimeYear": "99.52%",
     "time": 1060,
-    "timeDay": 1045,
+    "timeDay": 1046,
     "timeWeek": 1045,
     "timeMonth": 1042,
     "timeYear": 1052,
@@ -631,17 +631,17 @@
     "url": "$GGN",
     "icon": "$GGN_ICON",
     "slug": "gazelle-games",
-    "status": "up",
-    "uptime": "99.25%",
-    "uptimeDay": "98.93%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "97.72%",
+    "status": "degraded",
+    "uptime": "99.26%",
+    "uptimeDay": "98.75%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "97.71%",
     "uptimeYear": "98.79%",
-    "time": 1920,
-    "timeDay": 1533,
-    "timeWeek": 857,
-    "timeMonth": 2639,
-    "timeYear": 1443,
+    "time": 1899,
+    "timeDay": 2041,
+    "timeWeek": 1128,
+    "timeMonth": 2658,
+    "timeYear": 1447,
     "dailyMinutesDown": {
       "2025-12-13": 48,
       "2025-12-30": 17,
@@ -694,7 +694,7 @@
       "2026-11-14": 76,
       "2026-11-13": 839,
       "2026-11-15": 51,
-      "2026-11-30": 15
+      "2026-11-30": 18
     }
   },
   {
@@ -822,7 +822,7 @@
     "uptimeYear": "99.60%",
     "time": 952,
     "timeDay": 937,
-    "timeWeek": 966,
+    "timeWeek": 965,
     "timeMonth": 976,
     "timeYear": 962,
     "dailyMinutesDown": {
@@ -938,9 +938,9 @@
     "slug": "only-encodes",
     "status": "up",
     "uptime": "99.74%",
-    "uptimeDay": "98.97%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.70%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.74%",
     "uptimeYear": "99.30%",
     "time": 2030,
     "timeDay": 3732,
@@ -948,6 +948,7 @@
     "timeMonth": 1491,
     "timeYear": 2191,
     "dailyMinutesDown": {
+      "2026-03-19": 20,
       "2026-03-20": 69,
       "2026-03-21": 38,
       "2026-03-22": 44,
@@ -988,8 +989,7 @@
       "2026-10-27": 26,
       "2026-10-28": 17,
       "2026-11-03": 51,
-      "2026-11-19": 63,
-      "2026-11-30": 15
+      "2026-11-19": 63
     }
   },
   {
@@ -1214,9 +1214,9 @@
     "slug": "redacted",
     "status": "degraded",
     "uptime": "98.11%",
-    "uptimeDay": "98.68%",
-    "uptimeWeek": "99.49%",
-    "uptimeMonth": "94.55%",
+    "uptimeDay": "97.77%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "94.52%",
     "uptimeYear": "96.62%",
     "time": 1560,
     "timeDay": 2018,
@@ -1275,7 +1275,7 @@
       "2026-11-19": 349,
       "2026-11-20": 82,
       "2026-11-23": 33,
-      "2026-11-30": 19
+      "2026-11-30": 32
     }
   },
   {
@@ -1287,7 +1287,7 @@
     "uptime": "99.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.48%",
-    "uptimeMonth": "88.32%",
+    "uptimeMonth": "88.35%",
     "uptimeYear": "96.07%",
     "time": 951,
     "timeDay": 892,
