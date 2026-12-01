@@ -6,23 +6,23 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "68.28%",
-    "uptimeWeek": "73.72%",
-    "uptimeMonth": "93.95%",
-    "uptimeYear": "99.50%",
+    "uptimeDay": "69.81%",
+    "uptimeWeek": "73.58%",
+    "uptimeMonth": "93.92%",
+    "uptimeYear": "99.49%",
     "time": 1040,
-    "timeDay": 1064,
+    "timeDay": 1067,
     "timeWeek": 1050,
     "timeMonth": 1035,
     "timeYear": 1046,
     "dailyMinutesDown": {
-      "2026-11-25": 142,
+      "2026-11-25": 164,
       "2026-11-26": 473,
       "2026-11-27": 435,
       "2026-11-28": 369,
       "2026-11-29": 394,
       "2026-11-30": 424,
-      "2026-12-01": 415
+      "2026-12-01": 406
     }
   },
   {
@@ -482,15 +482,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "67.78%",
-    "uptimeWeek": "74.72%",
-    "uptimeMonth": "93.85%",
+    "uptimeDay": "67.88%",
+    "uptimeWeek": "74.63%",
+    "uptimeMonth": "93.82%",
     "uptimeYear": "99.49%",
     "time": 1054,
-    "timeDay": 1031,
-    "timeWeek": 1035,
+    "timeDay": 1029,
+    "timeWeek": 1034,
     "timeMonth": 1036,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -501,7 +501,7 @@
       "2026-11-28": 173,
       "2026-11-29": 291,
       "2026-11-30": 330,
-      "2026-12-01": 453
+      "2026-12-01": 464
     }
   },
   {
@@ -703,9 +703,9 @@
     "slug": "great-poster-wall",
     "status": "down",
     "uptime": "98.59%",
-    "uptimeDay": "52.45%",
-    "uptimeWeek": "92.92%",
-    "uptimeMonth": "98.21%",
+    "uptimeDay": "51.52%",
+    "uptimeWeek": "92.78%",
+    "uptimeMonth": "98.18%",
     "uptimeYear": "98.26%",
     "time": 1130,
     "timeDay": 1004,
@@ -752,7 +752,7 @@
       "2026-11-08": 30,
       "2026-11-23": 38,
       "2026-11-30": 29,
-      "2026-12-01": 685
+      "2026-12-01": 698
     }
   },
   {
@@ -822,7 +822,7 @@
     "uptimeMonth": "96.17%",
     "uptimeYear": "99.59%",
     "time": 950,
-    "timeDay": 949,
+    "timeDay": 947,
     "timeWeek": 966,
     "timeMonth": 975,
     "timeYear": 962,
@@ -999,9 +999,9 @@
     "slug": "orpheus",
     "status": "up",
     "uptime": "99.78%",
-    "uptimeDay": "99.42%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.91%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "99.05%",
     "time": 1034,
     "timeDay": 984,
@@ -1009,6 +1009,7 @@
     "timeMonth": 974,
     "timeYear": 1057,
     "dailyMinutesDown": {
+      "2026-07-14": 27,
       "2026-07-16": 166,
       "2026-07-18": 68,
       "2026-07-19": 131,
@@ -1070,8 +1071,7 @@
       "2026-10-27": 22,
       "2026-10-29": 22,
       "2026-11-12": 15,
-      "2026-11-30": 16,
-      "2026-12-01": 8
+      "2026-11-30": 16
     }
   },
   {
@@ -1286,16 +1286,16 @@
     "url": "$SC",
     "icon": "$SC_ICON",
     "slug": "secret-cinema",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.00%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "97.32%",
+    "uptimeDay": "99.08%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "97.33%",
     "uptimeYear": "96.07%",
     "time": 953,
-    "timeDay": 923,
-    "timeWeek": 2377,
-    "timeMonth": 1209,
+    "timeDay": 868,
+    "timeWeek": 2334,
+    "timeMonth": 1207,
     "timeYear": 977,
     "dailyMinutesDown": {
       "2026-08-08": 15,
@@ -1365,7 +1365,7 @@
       "2026-11-20": 18,
       "2026-11-23": 36,
       "2026-11-26": 16,
-      "2026-12-01": 4
+      "2026-12-01": 13
     }
   },
   {
