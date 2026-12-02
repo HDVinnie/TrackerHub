@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "69.92%",
-    "uptimeWeek": "74.17%",
-    "uptimeMonth": "94.06%",
+    "uptimeDay": "68.96%",
+    "uptimeWeek": "74.03%",
+    "uptimeMonth": "94.02%",
     "uptimeYear": "99.50%",
     "time": 1040,
-    "timeDay": 1063,
+    "timeDay": 1058,
     "timeWeek": 1051,
     "timeMonth": 1035,
     "timeYear": 1046,
@@ -23,7 +23,7 @@
       "2026-11-29": 394,
       "2026-11-30": 424,
       "2026-12-01": 443,
-      "2026-12-02": 43
+      "2026-12-02": 57
     }
   },
   {
@@ -443,17 +443,17 @@
     "url": "$BTN",
     "icon": "$BTN_ICON",
     "slug": "broadcas-the-net",
-    "status": "up",
+    "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.19%",
     "time": 958,
-    "timeDay": 256,
-    "timeWeek": 446,
-    "timeMonth": 1085,
-    "timeYear": 987,
+    "timeDay": 157,
+    "timeWeek": 398,
+    "timeMonth": 1065,
+    "timeYear": 985,
     "dailyMinutesDown": {
       "2025-12-10": 742,
       "2025-12-09": 828,
@@ -475,7 +475,8 @@
       "2026-08-22": 19,
       "2026-08-25": 590,
       "2026-09-26": 114,
-      "2026-10-21": 1186
+      "2026-10-21": 1186,
+      "2026-12-02": 2
     }
   },
   {
@@ -483,14 +484,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "69.78%",
-    "uptimeWeek": "75.33%",
-    "uptimeMonth": "93.90%",
+    "uptimeDay": "68.89%",
+    "uptimeWeek": "75.31%",
+    "uptimeMonth": "93.87%",
     "uptimeYear": "99.49%",
     "time": 1054,
-    "timeDay": 1028,
+    "timeDay": 1023,
     "timeWeek": 1033,
     "timeMonth": 1036,
     "timeYear": 1052,
@@ -503,7 +504,7 @@
       "2026-11-29": 291,
       "2026-11-30": 330,
       "2026-12-01": 468,
-      "2026-12-02": 64
+      "2026-12-02": 77
     }
   },
   {
@@ -705,9 +706,9 @@
     "slug": "great-poster-wall",
     "status": "down",
     "uptime": "98.58%",
-    "uptimeDay": "30.27%",
-    "uptimeWeek": "89.75%",
-    "uptimeMonth": "97.48%",
+    "uptimeDay": "29.26%",
+    "uptimeWeek": "89.61%",
+    "uptimeMonth": "97.45%",
     "uptimeYear": "98.20%",
     "time": 1127,
     "timeDay": 947,
@@ -754,7 +755,7 @@
       "2026-11-08": 30,
       "2026-11-23": 38,
       "2026-11-30": 29,
-      "2026-12-02": 147,
+      "2026-12-02": 162,
       "2026-12-01": 857
     }
   },
@@ -1294,7 +1295,7 @@
     "uptime": "99.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.85%",
-    "uptimeMonth": "98.06%",
+    "uptimeMonth": "98.09%",
     "uptimeYear": "96.07%",
     "time": 953,
     "timeDay": 869,
