@@ -32,7 +32,7 @@
     "slug": "alpha-ratio",
     "status": "up",
     "uptime": "99.53%",
-    "uptimeDay": "52.58%",
+    "uptimeDay": "53.00%",
     "uptimeWeek": "91.26%",
     "uptimeMonth": "97.95%",
     "uptimeYear": "97.94%",
@@ -704,7 +704,7 @@
     "slug": "great-poster-wall",
     "status": "up",
     "uptime": "98.50%",
-    "uptimeDay": "57.28%",
+    "uptimeDay": "57.68%",
     "uptimeWeek": "71.58%",
     "uptimeMonth": "93.30%",
     "uptimeYear": "97.85%",
@@ -1374,17 +1374,17 @@
     "url": "$TL",
     "icon": "$TL_ICON",
     "slug": "torrent-leech",
-    "status": "degraded",
+    "status": "up",
     "uptime": "97.57%",
-    "uptimeDay": "76.35%",
-    "uptimeWeek": "92.84%",
-    "uptimeMonth": "98.26%",
+    "uptimeDay": "76.57%",
+    "uptimeWeek": "92.82%",
+    "uptimeMonth": "98.25%",
     "uptimeYear": "99.79%",
     "time": 843,
-    "timeDay": 2822,
-    "timeWeek": 2608,
-    "timeMonth": 2069,
-    "timeYear": 960,
+    "timeDay": 2506,
+    "timeWeek": 2550,
+    "timeMonth": 2055,
+    "timeYear": 959,
     "dailyMinutesDown": {
       "2025-12-07": 15,
       "2026-01-16": 51,
@@ -1400,7 +1400,7 @@
       "2026-11-30": 30,
       "2026-12-01": 61,
       "2026-12-02": 366,
-      "2026-12-03": 266
+      "2026-12-03": 268
     }
   }
 ]
