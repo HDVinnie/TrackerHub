@@ -40,7 +40,7 @@
     "time": 3757,
     "timeDay": 441,
     "timeWeek": 942,
-    "timeMonth": 2783,
+    "timeMonth": 2791,
     "timeYear": 3829,
     "dailyMinutesDown": {
       "2025-12-05": 18,
@@ -483,26 +483,26 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "74.75%",
-    "uptimeWeek": "74.32%",
-    "uptimeMonth": "93.57%",
-    "uptimeYear": "99.46%",
+    "uptimeDay": "74.63%",
+    "uptimeWeek": "74.45%",
+    "uptimeMonth": "93.61%",
+    "uptimeYear": "99.47%",
     "time": 1059,
-    "timeDay": 1084,
-    "timeWeek": 1040,
+    "timeDay": 1085,
+    "timeWeek": 1041,
     "timeMonth": 1036,
     "timeYear": 1052,
     "dailyMinutesDown": {
-      "2026-11-27": 331,
+      "2026-11-27": 315,
       "2026-11-28": 173,
       "2026-11-29": 291,
       "2026-11-30": 330,
       "2026-12-01": 468,
       "2026-12-02": 576,
       "2026-12-03": 370,
-      "2026-12-04": 280
+      "2026-12-04": 282
     }
   },
   {
@@ -820,17 +820,17 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "98.22%",
-    "uptimeWeek": "91.76%",
-    "uptimeMonth": "95.32%",
-    "uptimeYear": "99.58%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "91.90%",
+    "uptimeMonth": "95.34%",
+    "uptimeYear": "99.57%",
     "time": 950,
     "timeDay": 962,
     "timeWeek": 957,
     "timeMonth": 974,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-10-28": 19,
+      "2026-10-28": 38,
       "2026-10-29": 35,
       "2026-10-30": 60,
       "2026-10-31": 17,
@@ -861,7 +861,7 @@
       "2026-12-01": 188,
       "2026-12-02": 337,
       "2026-12-03": 59,
-      "2026-12-04": 26
+      "2026-12-04": 20
     }
   },
   {
