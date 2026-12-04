@@ -7,8 +7,8 @@
     "status": "degraded",
     "uptime": "99.87%",
     "uptimeDay": "72.30%",
-    "uptimeWeek": "69.63%",
-    "uptimeMonth": "93.01%",
+    "uptimeWeek": "69.55%",
+    "uptimeMonth": "92.99%",
     "uptimeYear": "99.42%",
     "time": 1039,
     "timeDay": 1027,
@@ -23,7 +23,7 @@
       "2026-12-01": 443,
       "2026-12-02": 702,
       "2026-12-03": 341,
-      "2026-12-04": 369
+      "2026-12-04": 377
     }
   },
   {
@@ -401,7 +401,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
     "time": 684,
-    "timeDay": 700,
+    "timeDay": 461,
     "timeWeek": 521,
     "timeMonth": 482,
     "timeYear": 652,
@@ -486,13 +486,13 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "76.91%",
-    "uptimeWeek": "74.84%",
-    "uptimeMonth": "93.60%",
+    "uptimeWeek": "74.77%",
+    "uptimeMonth": "93.58%",
     "uptimeYear": "99.47%",
     "time": 1059,
     "timeDay": 1083,
     "timeWeek": 1042,
-    "timeMonth": 1037,
+    "timeMonth": 1036,
     "timeYear": 1052,
     "dailyMinutesDown": {
       "2026-11-27": 296,
@@ -502,7 +502,7 @@
       "2026-12-01": 468,
       "2026-12-02": 576,
       "2026-12-03": 370,
-      "2026-12-04": 304
+      "2026-12-04": 311
     }
   },
   {
@@ -818,19 +818,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "98.64%",
-    "uptimeWeek": "92.11%",
-    "uptimeMonth": "95.34%",
-    "uptimeYear": "99.57%",
+    "uptimeDay": "98.46%",
+    "uptimeWeek": "92.08%",
+    "uptimeMonth": "95.33%",
+    "uptimeYear": "99.58%",
     "time": 950,
-    "timeDay": 956,
+    "timeDay": 958,
     "timeWeek": 956,
     "timeMonth": 974,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-10-28": 38,
+      "2026-10-28": 19,
       "2026-10-29": 35,
       "2026-10-30": 60,
       "2026-10-31": 17,
@@ -861,7 +861,7 @@
       "2026-12-01": 188,
       "2026-12-02": 337,
       "2026-12-03": 59,
-      "2026-12-04": 20
+      "2026-12-04": 23
     }
   },
   {
