@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "78.93%",
-    "uptimeWeek": "69.93%",
-    "uptimeMonth": "93.01%",
+    "uptimeDay": "78.91%",
+    "uptimeWeek": "69.86%",
+    "uptimeMonth": "92.99%",
     "uptimeYear": "99.42%",
     "time": 1039,
     "timeDay": 1037,
@@ -23,7 +23,7 @@
       "2026-12-02": 702,
       "2026-12-03": 341,
       "2026-12-04": 440,
-      "2026-12-05": 255
+      "2026-12-05": 261
     }
   },
   {
@@ -484,9 +484,9 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "74.99%",
-    "uptimeWeek": "72.80%",
-    "uptimeMonth": "93.47%",
-    "uptimeYear": "99.46%",
+    "uptimeWeek": "72.73%",
+    "uptimeMonth": "93.45%",
+    "uptimeYear": "99.45%",
     "time": 1059,
     "timeDay": 1024,
     "timeWeek": 1042,
@@ -500,7 +500,7 @@
       "2026-12-02": 576,
       "2026-12-03": 370,
       "2026-12-04": 422,
-      "2026-12-05": 266
+      "2026-12-05": 273
     }
   },
   {
@@ -816,19 +816,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "97.52%",
-    "uptimeWeek": "92.50%",
-    "uptimeMonth": "95.31%",
-    "uptimeYear": "99.57%",
+    "uptimeDay": "97.36%",
+    "uptimeWeek": "92.48%",
+    "uptimeMonth": "95.30%",
+    "uptimeYear": "99.58%",
     "time": 947,
-    "timeDay": 953,
-    "timeWeek": 954,
+    "timeDay": 954,
+    "timeWeek": 955,
     "timeMonth": 973,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-10-29": 35,
+      "2026-10-29": 18,
       "2026-10-30": 60,
       "2026-10-31": 17,
       "2026-11-04": 54,
@@ -859,7 +859,7 @@
       "2026-12-02": 337,
       "2026-12-03": 59,
       "2026-12-04": 20,
-      "2026-12-05": 36
+      "2026-12-05": 38
     }
   },
   {
