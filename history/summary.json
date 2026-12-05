@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "69.87%",
-    "uptimeWeek": "69.11%",
-    "uptimeMonth": "92.89%",
+    "uptimeDay": "69.30%",
+    "uptimeWeek": "69.03%",
+    "uptimeMonth": "92.87%",
     "uptimeYear": "99.41%",
     "time": 1041,
     "timeDay": 1011,
@@ -23,7 +23,7 @@
       "2026-12-02": 702,
       "2026-12-03": 341,
       "2026-12-04": 440,
-      "2026-12-05": 128
+      "2026-12-05": 137
     }
   },
   {
@@ -172,16 +172,16 @@
     "url": "$ATH",
     "icon": "$ATH_ICON",
     "slug": "anthelion",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.34%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.53%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.52%",
     "uptimeMonth": "99.45%",
     "uptimeYear": "97.34%",
-    "time": 1155,
-    "timeDay": 768,
-    "timeWeek": 1899,
-    "timeMonth": 1333,
+    "time": 1156,
+    "timeDay": 823,
+    "timeWeek": 1857,
+    "timeMonth": 1331,
     "timeYear": 1193,
     "dailyMinutesDown": {
       "2025-12-19": 38,
@@ -257,7 +257,8 @@
       "2026-11-05": 16,
       "2026-11-12": 175,
       "2026-11-23": 18,
-      "2026-12-02": 47
+      "2026-12-02": 47,
+      "2026-12-05": 1
     }
   },
   {
@@ -483,13 +484,13 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "69.86%",
-    "uptimeWeek": "73.60%",
-    "uptimeMonth": "93.39%",
+    "uptimeDay": "69.30%",
+    "uptimeWeek": "73.52%",
+    "uptimeMonth": "93.37%",
     "uptimeYear": "99.45%",
     "time": 1054,
     "timeDay": 1071,
-    "timeWeek": 1045,
+    "timeWeek": 1044,
     "timeMonth": 1037,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -501,7 +502,7 @@
       "2026-12-02": 576,
       "2026-12-03": 370,
       "2026-12-04": 422,
-      "2026-12-05": 119
+      "2026-12-05": 127
     }
   },
   {
@@ -824,7 +825,7 @@
     "uptimeMonth": "95.27%",
     "uptimeYear": "99.57%",
     "time": 952,
-    "timeDay": 972,
+    "timeDay": 971,
     "timeWeek": 956,
     "timeMonth": 973,
     "timeYear": 962,
