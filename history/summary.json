@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "76.89%",
+    "uptimeDay": "76.54%",
     "uptimeWeek": "69.80%",
-    "uptimeMonth": "92.97%",
+    "uptimeMonth": "92.96%",
     "uptimeYear": "99.41%",
     "time": 1039,
     "timeDay": 1035,
-    "timeWeek": 1053,
+    "timeWeek": 1052,
     "timeMonth": 1034,
     "timeYear": 1046,
     "dailyMinutesDown": {
@@ -23,7 +23,7 @@
       "2026-12-02": 702,
       "2026-12-03": 341,
       "2026-12-04": 440,
-      "2026-12-05": 249
+      "2026-12-05": 254
     }
   },
   {
@@ -481,15 +481,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "72.99%",
-    "uptimeWeek": "72.61%",
-    "uptimeMonth": "93.37%",
+    "uptimeDay": "72.70%",
+    "uptimeWeek": "72.62%",
+    "uptimeMonth": "93.36%",
     "uptimeYear": "99.45%",
     "time": 1059,
     "timeDay": 1022,
-    "timeWeek": 1042,
+    "timeWeek": 1041,
     "timeMonth": 1037,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -501,7 +501,7 @@
       "2026-12-02": 576,
       "2026-12-03": 370,
       "2026-12-04": 422,
-      "2026-12-05": 267
+      "2026-12-05": 271
     }
   },
   {
@@ -819,9 +819,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "97.48%",
-    "uptimeWeek": "92.50%",
-    "uptimeMonth": "95.31%",
+    "uptimeDay": "97.91%",
+    "uptimeWeek": "92.56%",
+    "uptimeMonth": "95.32%",
     "uptimeYear": "99.57%",
     "time": 947,
     "timeDay": 952,
@@ -829,6 +829,7 @@
     "timeMonth": 973,
     "timeYear": 962,
     "dailyMinutesDown": {
+      "2026-10-28": 19,
       "2026-10-29": 35,
       "2026-10-30": 60,
       "2026-10-31": 17,
@@ -860,7 +861,7 @@
       "2026-12-02": 337,
       "2026-12-03": 59,
       "2026-12-04": 20,
-      "2026-12-05": 36
+      "2026-12-05": 30
     }
   },
   {
