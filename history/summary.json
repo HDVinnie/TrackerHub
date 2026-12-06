@@ -4,16 +4,16 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "77.84%",
-    "uptimeWeek": "69.88%",
-    "uptimeMonth": "93.07%",
+    "uptimeDay": "78.62%",
+    "uptimeWeek": "69.98%",
+    "uptimeMonth": "93.09%",
     "uptimeYear": "99.42%",
     "time": 1041,
-    "timeDay": 1057,
-    "timeWeek": 1056,
-    "timeMonth": 1034,
+    "timeDay": 1061,
+    "timeWeek": 1057,
+    "timeMonth": 1035,
     "timeYear": 1046,
     "dailyMinutesDown": {
       "2026-11-29": 252,
@@ -23,7 +23,7 @@
       "2026-12-03": 341,
       "2026-12-04": 440,
       "2026-12-05": 317,
-      "2026-12-06": 118
+      "2026-12-06": 108
     }
   },
   {
@@ -485,12 +485,12 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "77.35%",
-    "uptimeWeek": "71.83%",
-    "uptimeMonth": "93.41%",
+    "uptimeDay": "77.25%",
+    "uptimeWeek": "71.67%",
+    "uptimeMonth": "93.37%",
     "uptimeYear": "99.45%",
     "time": 1054,
-    "timeDay": 1015,
+    "timeDay": 1016,
     "timeWeek": 1038,
     "timeMonth": 1035,
     "timeYear": 1052,
@@ -503,7 +503,7 @@
       "2026-12-03": 370,
       "2026-12-04": 422,
       "2026-12-05": 315,
-      "2026-12-06": 113
+      "2026-12-06": 130
     }
   },
   {
@@ -821,9 +821,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "98.48%",
-    "uptimeWeek": "92.34%",
-    "uptimeMonth": "95.32%",
+    "uptimeDay": "99.23%",
+    "uptimeWeek": "92.45%",
+    "uptimeMonth": "95.35%",
     "uptimeYear": "99.58%",
     "time": 950,
     "timeDay": 959,
@@ -831,6 +831,7 @@
     "timeMonth": 973,
     "timeYear": 962,
     "dailyMinutesDown": {
+      "2026-10-29": 18,
       "2026-10-30": 60,
       "2026-10-31": 17,
       "2026-11-04": 54,
@@ -861,8 +862,7 @@
       "2026-12-02": 337,
       "2026-12-03": 59,
       "2026-12-04": 20,
-      "2026-12-05": 41,
-      "2026-12-06": 11
+      "2026-12-05": 41
     }
   },
   {
