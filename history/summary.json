@@ -11,7 +11,7 @@
     "uptimeMonth": "93.18%",
     "uptimeYear": "99.43%",
     "time": 1039,
-    "timeDay": 1064,
+    "timeDay": 1065,
     "timeWeek": 1061,
     "timeMonth": 1035,
     "timeYear": 1046,
@@ -875,7 +875,7 @@
     "time": 1261,
     "timeDay": 685,
     "timeWeek": 699,
-    "timeMonth": 860,
+    "timeMonth": 848,
     "timeYear": 1184,
     "dailyMinutesDown": {
       "2025-12-19": 38,
@@ -933,17 +933,17 @@
     "url": "$OE",
     "icon": "$OE_ICON",
     "slug": "only-encodes",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.75%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "99.57%",
+    "uptimeWeek": "99.68%",
+    "uptimeMonth": "99.78%",
     "uptimeYear": "99.31%",
     "time": 2047,
-    "timeDay": 6304,
-    "timeWeek": 2532,
-    "timeMonth": 1247,
-    "timeYear": 2199,
+    "timeDay": 4323,
+    "timeWeek": 2423,
+    "timeMonth": 1236,
+    "timeYear": 2197,
     "dailyMinutesDown": {
       "2026-03-21": 38,
       "2026-03-22": 44,
@@ -987,7 +987,7 @@
       "2026-11-19": 63,
       "2026-12-03": 21,
       "2026-12-04": 5,
-      "2026-12-06": 3
+      "2026-12-06": 6
     }
   },
   {
@@ -1296,7 +1296,7 @@
     "time": 951,
     "timeDay": 824,
     "timeWeek": 1039,
-    "timeMonth": 1230,
+    "timeMonth": 1231,
     "timeYear": 977,
     "dailyMinutesDown": {
       "2026-08-08": 15,
