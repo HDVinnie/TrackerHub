@@ -4,11 +4,11 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "80.92%",
-    "uptimeWeek": "71.35%",
-    "uptimeMonth": "93.41%",
+    "uptimeDay": "80.52%",
+    "uptimeWeek": "71.29%",
+    "uptimeMonth": "93.39%",
     "uptimeYear": "99.45%",
     "time": 1039,
     "timeDay": 1037,
@@ -22,7 +22,7 @@
       "2026-12-04": 440,
       "2026-12-05": 317,
       "2026-12-06": 407,
-      "2026-12-07": 239
+      "2026-12-07": 244
     }
   },
   {
@@ -323,17 +323,17 @@
     "url": "$BHD",
     "icon": "$BHD_ICON",
     "slug": "beyond-hd",
-    "status": "down",
+    "status": "degraded",
     "uptime": "97.05%",
-    "uptimeDay": "89.06%",
-    "uptimeWeek": "98.44%",
-    "uptimeMonth": "99.33%",
+    "uptimeDay": "88.62%",
+    "uptimeWeek": "98.37%",
+    "uptimeMonth": "99.32%",
     "uptimeYear": "99.59%",
-    "time": 1909,
-    "timeDay": 5958,
-    "timeWeek": 3868,
-    "timeMonth": 3586,
-    "timeYear": 2278,
+    "time": 1914,
+    "timeDay": 5699,
+    "timeWeek": 3851,
+    "timeMonth": 3587,
+    "timeYear": 2281,
     "dailyMinutesDown": {
       "2025-12-23": 17,
       "2025-12-25": 18,
@@ -364,7 +364,7 @@
       "2026-10-27": 544,
       "2026-11-17": 107,
       "2026-11-16": 28,
-      "2026-12-07": 158
+      "2026-12-07": 164
     }
   },
   {
@@ -491,7 +491,7 @@
     "uptimeYear": "99.45%",
     "time": 1058,
     "timeDay": 1018,
-    "timeWeek": 1039,
+    "timeWeek": 1040,
     "timeMonth": 1032,
     "timeYear": 1052,
     "dailyMinutesDown": {
