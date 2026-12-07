@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "79.82%",
-    "uptimeWeek": "71.46%",
-    "uptimeMonth": "93.43%",
+    "uptimeDay": "80.20%",
+    "uptimeWeek": "71.51%",
+    "uptimeMonth": "93.45%",
     "uptimeYear": "99.45%",
     "time": 1038,
-    "timeDay": 1044,
-    "timeWeek": 1064,
+    "timeDay": 1041,
+    "timeWeek": 1065,
     "timeMonth": 1035,
     "timeYear": 1046,
     "dailyMinutesDown": {
@@ -23,7 +23,7 @@
       "2026-12-04": 440,
       "2026-12-05": 317,
       "2026-12-06": 407,
-      "2026-12-07": 180
+      "2026-12-07": 175
     }
   },
   {
@@ -492,7 +492,7 @@
     "time": 1053,
     "timeDay": 1007,
     "timeWeek": 1039,
-    "timeMonth": 1033,
+    "timeMonth": 1032,
     "timeYear": 1052,
     "dailyMinutesDown": {
       "2026-11-30": 112,
