@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "77.68%",
-    "uptimeWeek": "71.48%",
-    "uptimeMonth": "93.44%",
+    "uptimeDay": "77.40%",
+    "uptimeWeek": "71.44%",
+    "uptimeMonth": "93.43%",
     "uptimeYear": "99.45%",
     "time": 1042,
-    "timeDay": 1030,
+    "timeDay": 1021,
     "timeWeek": 1038,
     "timeMonth": 1035,
     "timeYear": 1046,
@@ -23,7 +23,7 @@
       "2026-12-05": 317,
       "2026-12-06": 407,
       "2026-12-07": 376,
-      "2026-12-08": 119
+      "2026-12-08": 123
     }
   },
   {
@@ -136,9 +136,9 @@
     "slug": "anime-bytes",
     "status": "degraded",
     "uptime": "98.88%",
-    "uptimeDay": "97.42%",
-    "uptimeWeek": "99.26%",
-    "uptimeMonth": "99.83%",
+    "uptimeDay": "96.75%",
+    "uptimeWeek": "99.16%",
+    "uptimeMonth": "99.81%",
     "uptimeYear": "99.84%",
     "time": 1931,
     "timeDay": 21738,
@@ -166,7 +166,7 @@
       "2026-10-21": 49,
       "2026-10-20": 6,
       "2026-12-05": 38,
-      "2026-12-08": 37
+      "2026-12-08": 47
     }
   },
   {
@@ -486,15 +486,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "69.81%",
-    "uptimeWeek": "73.14%",
-    "uptimeMonth": "93.82%",
+    "uptimeDay": "69.26%",
+    "uptimeWeek": "73.06%",
+    "uptimeMonth": "93.80%",
     "uptimeYear": "99.48%",
     "time": 1053,
-    "timeDay": 1047,
-    "timeWeek": 1040,
+    "timeDay": 1044,
+    "timeWeek": 1039,
     "timeMonth": 1032,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -504,7 +504,7 @@
       "2026-12-05": 315,
       "2026-12-06": 440,
       "2026-12-07": 444,
-      "2026-12-08": 173
+      "2026-12-08": 181
     }
   },
   {
@@ -707,12 +707,12 @@
     "status": "up",
     "uptime": "98.50%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "74.01%",
+    "uptimeWeek": "74.10%",
     "uptimeMonth": "93.34%",
     "uptimeYear": "97.85%",
     "time": 1117,
     "timeDay": 745,
-    "timeWeek": 1277,
+    "timeWeek": 1293,
     "timeMonth": 1540,
     "timeYear": 1231,
     "dailyMinutesDown": {
@@ -823,17 +823,17 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "94.07%",
-    "uptimeWeek": "93.84%",
-    "uptimeMonth": "95.07%",
+    "uptimeDay": "94.88%",
+    "uptimeWeek": "93.95%",
+    "uptimeMonth": "95.10%",
     "uptimeYear": "99.58%",
     "time": 950,
-    "timeDay": 934,
+    "timeDay": 933,
     "timeWeek": 951,
     "timeMonth": 970,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-11-05": 6,
+      "2026-11-05": 23,
       "2026-11-06": 44,
       "2026-11-09": 60,
       "2026-11-10": 23,
@@ -863,7 +863,7 @@
       "2026-12-05": 41,
       "2026-12-06": 58,
       "2026-12-07": 37,
-      "2026-12-08": 49
+      "2026-12-08": 37
     }
   },
   {
@@ -1090,8 +1090,8 @@
     "uptimeYear": "99.61%",
     "time": 916,
     "timeDay": 1048,
-    "timeWeek": 1742,
-    "timeMonth": 1449,
+    "timeWeek": 1787,
+    "timeMonth": 1453,
     "timeYear": 971,
     "dailyMinutesDown": {
       "2025-12-19": 37,
@@ -1296,9 +1296,9 @@
     "slug": "secret-cinema",
     "status": "up",
     "uptime": "99.01%",
-    "uptimeDay": "99.21%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "99.24%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.26%",
     "uptimeYear": "96.07%",
     "time": 955,
     "timeDay": 924,
@@ -1306,6 +1306,7 @@
     "timeMonth": 1242,
     "timeYear": 977,
     "dailyMinutesDown": {
+      "2026-08-08": 15,
       "2026-08-09": 36,
       "2026-08-13": 56,
       "2026-08-14": 23,
@@ -1372,8 +1373,7 @@
       "2026-11-20": 18,
       "2026-11-23": 36,
       "2026-11-26": 16,
-      "2026-12-02": 21,
-      "2026-12-08": 11
+      "2026-12-02": 21
     }
   },
   {
