@@ -6,12 +6,12 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "72.25%",
+    "uptimeDay": "72.59%",
     "uptimeWeek": "70.79%",
     "uptimeMonth": "93.28%",
     "uptimeYear": "99.44%",
     "time": 1040,
-    "timeDay": 1040,
+    "timeDay": 1043,
     "timeWeek": 1041,
     "timeMonth": 1035,
     "timeYear": 1046,
@@ -326,9 +326,9 @@
     "slug": "beyond-hd",
     "status": "down",
     "uptime": "97.04%",
-    "uptimeDay": "61.95%",
-    "uptimeWeek": "94.56%",
-    "uptimeMonth": "98.44%",
+    "uptimeDay": "61.44%",
+    "uptimeWeek": "94.49%",
+    "uptimeMonth": "98.42%",
     "uptimeYear": "99.52%",
     "time": 1913,
     "timeDay": 5142,
@@ -365,7 +365,7 @@
       "2026-10-27": 544,
       "2026-11-17": 107,
       "2026-11-16": 28,
-      "2026-12-08": 69,
+      "2026-12-08": 77,
       "2026-12-07": 478
     }
   },
@@ -487,12 +487,12 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "69.15%",
-    "uptimeWeek": "73.06%",
-    "uptimeMonth": "93.80%",
+    "uptimeDay": "68.90%",
+    "uptimeWeek": "72.99%",
+    "uptimeMonth": "93.78%",
     "uptimeYear": "99.48%",
     "time": 1058,
-    "timeDay": 1006,
+    "timeDay": 1008,
     "timeWeek": 1038,
     "timeMonth": 1032,
     "timeYear": 1052,
@@ -504,7 +504,7 @@
       "2026-12-05": 315,
       "2026-12-06": 440,
       "2026-12-07": 444,
-      "2026-12-08": 21
+      "2026-12-08": 28
     }
   },
   {
@@ -514,9 +514,9 @@
     "slug": "empornium",
     "status": "up",
     "uptime": "97.43%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "89.05%",
     "time": 728,
     "timeDay": 396,
@@ -597,8 +597,7 @@
       "2026-10-23": 18,
       "2026-10-28": 22,
       "2026-11-14": 3,
-      "2026-11-27": 15,
-      "2026-12-08": 5
+      "2026-11-27": 15
     }
   },
   {
@@ -1221,17 +1220,17 @@
     "url": "$RED",
     "icon": "$RED_ICON",
     "slug": "redacted",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.15%",
-    "uptimeDay": "93.94%",
-    "uptimeWeek": "91.98%",
-    "uptimeMonth": "96.82%",
+    "uptimeDay": "93.65%",
+    "uptimeWeek": "91.94%",
+    "uptimeMonth": "96.81%",
     "uptimeYear": "96.46%",
     "time": 1623,
-    "timeDay": 3166,
-    "timeWeek": 2180,
-    "timeMonth": 2226,
-    "timeYear": 1377,
+    "timeDay": 2990,
+    "timeWeek": 2114,
+    "timeMonth": 2203,
+    "timeYear": 1376,
     "dailyMinutesDown": {
       "2026-02-13": 86,
       "2026-02-12": 105,
@@ -1288,7 +1287,7 @@
       "2026-12-02": 422,
       "2026-12-04": 299,
       "2026-12-07": 84,
-      "2026-12-08": 3
+      "2026-12-08": 7
     }
   },
   {
