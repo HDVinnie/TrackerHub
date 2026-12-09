@@ -4,17 +4,17 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "80.65%",
-    "uptimeWeek": "72.55%",
-    "uptimeMonth": "93.42%",
+    "uptimeDay": "81.07%",
+    "uptimeWeek": "72.67%",
+    "uptimeMonth": "93.43%",
     "uptimeYear": "99.45%",
     "time": 1040,
-    "timeDay": 1022,
-    "timeWeek": 1034,
+    "timeDay": 1026,
+    "timeWeek": 1035,
     "timeMonth": 1035,
-    "timeYear": 1045,
+    "timeYear": 1046,
     "dailyMinutesDown": {
       "2026-12-02": 660,
       "2026-12-03": 341,
@@ -23,7 +23,7 @@
       "2026-12-06": 407,
       "2026-12-07": 376,
       "2026-12-08": 259,
-      "2026-12-09": 83
+      "2026-12-09": 77
     }
   },
   {
@@ -334,7 +334,7 @@
     "time": 1921,
     "timeDay": 1853,
     "timeWeek": 3099,
-    "timeMonth": 3397,
+    "timeMonth": 3445,
     "timeYear": 2272,
     "dailyMinutesDown": {
       "2025-12-23": 17,
@@ -485,16 +485,16 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "73.79%",
-    "uptimeWeek": "74.19%",
-    "uptimeMonth": "94.06%",
-    "uptimeYear": "99.50%",
+    "uptimeDay": "74.13%",
+    "uptimeWeek": "74.24%",
+    "uptimeMonth": "94.07%",
+    "uptimeYear": "99.51%",
     "time": 1058,
-    "timeDay": 1070,
+    "timeDay": 1071,
     "timeWeek": 1045,
-    "timeMonth": 1032,
+    "timeMonth": 1033,
     "timeYear": 1052,
     "dailyMinutesDown": {
       "2026-12-02": 155,
@@ -504,7 +504,7 @@
       "2026-12-06": 440,
       "2026-12-07": 444,
       "2026-12-08": 357,
-      "2026-12-09": 99
+      "2026-12-09": 95
     }
   },
   {
@@ -707,7 +707,7 @@
     "status": "up",
     "uptime": "98.51%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "83.66%",
+    "uptimeWeek": "83.73%",
     "uptimeMonth": "93.34%",
     "uptimeYear": "97.85%",
     "time": 1118,
@@ -1226,7 +1226,7 @@
     "uptimeMonth": "96.84%",
     "uptimeYear": "96.45%",
     "time": 1655,
-    "timeDay": 3123,
+    "timeDay": 3362,
     "timeWeek": 2783,
     "timeMonth": 2587,
     "timeYear": 1445,
