@@ -4,16 +4,16 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "67.71%",
-    "uptimeWeek": "74.54%",
-    "uptimeMonth": "94.14%",
+    "uptimeDay": "68.44%",
+    "uptimeWeek": "74.61%",
+    "uptimeMonth": "94.16%",
     "uptimeYear": "99.51%",
     "time": 1040,
-    "timeDay": 1015,
-    "timeWeek": 1034,
-    "timeMonth": 1032,
+    "timeDay": 1018,
+    "timeWeek": 1035,
+    "timeMonth": 1033,
     "timeYear": 1045,
     "dailyMinutesDown": {
       "2026-12-05": 220,
@@ -22,7 +22,7 @@
       "2026-12-08": 259,
       "2026-12-09": 402,
       "2026-12-10": 530,
-      "2026-12-11": 374
+      "2026-12-11": 367
     }
   },
   {
@@ -183,7 +183,7 @@
     "time": 1153,
     "timeDay": 721,
     "timeWeek": 925,
-    "timeMonth": 1339,
+    "timeMonth": 1344,
     "timeYear": 1194,
     "dailyMinutesDown": {
       "2025-12-19": 38,
@@ -484,15 +484,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "73.72%",
-    "uptimeWeek": "74.30%",
-    "uptimeMonth": "94.09%",
+    "uptimeDay": "74.08%",
+    "uptimeWeek": "74.35%",
+    "uptimeMonth": "94.10%",
     "uptimeYear": "99.51%",
     "time": 1058,
-    "timeDay": 1059,
-    "timeWeek": 1046,
+    "timeDay": 1060,
+    "timeWeek": 1047,
     "timeMonth": 1034,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -502,7 +502,7 @@
       "2026-12-08": 357,
       "2026-12-09": 418,
       "2026-12-10": 418,
-      "2026-12-11": 354
+      "2026-12-11": 349
     }
   },
   {
@@ -821,9 +821,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "95.61%",
-    "uptimeWeek": "96.63%",
-    "uptimeMonth": "94.91%",
+    "uptimeDay": "96.11%",
+    "uptimeWeek": "96.71%",
+    "uptimeMonth": "94.92%",
     "uptimeYear": "99.58%",
     "time": 952,
     "timeDay": 928,
@@ -831,6 +831,7 @@
     "timeMonth": 966,
     "timeYear": 962,
     "dailyMinutesDown": {
+      "2026-11-10": 6,
       "2026-11-12": 19,
       "2026-11-13": 104,
       "2026-11-14": 25,
@@ -860,7 +861,7 @@
       "2026-12-08": 58,
       "2026-12-09": 54,
       "2026-12-10": 46,
-      "2026-12-11": 46
+      "2026-12-11": 39
     }
   },
   {
@@ -945,7 +946,7 @@
     "timeDay": 499,
     "timeWeek": 1589,
     "timeMonth": 1232,
-    "timeYear": 2186,
+    "timeYear": 2188,
     "dailyMinutesDown": {
       "2026-03-20": 23,
       "2026-03-21": 38,
@@ -1300,7 +1301,7 @@
     "time": 957,
     "timeDay": 801,
     "timeWeek": 859,
-    "timeMonth": 1283,
+    "timeMonth": 1286,
     "timeYear": 978,
     "dailyMinutesDown": {
       "2026-08-09": 36,
