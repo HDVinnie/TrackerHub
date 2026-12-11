@@ -4,26 +4,26 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "68.47%",
-    "uptimeWeek": "74.31%",
-    "uptimeMonth": "94.09%",
+    "uptimeDay": "68.76%",
+    "uptimeWeek": "74.67%",
+    "uptimeMonth": "94.17%",
     "uptimeYear": "99.51%",
     "time": 1038,
-    "timeDay": 1031,
-    "timeWeek": 1034,
+    "timeDay": 1033,
+    "timeWeek": 1035,
     "timeMonth": 1033,
     "timeYear": 1045,
     "dailyMinutesDown": {
-      "2026-12-04": 179,
+      "2026-12-04": 141,
       "2026-12-05": 317,
       "2026-12-06": 407,
       "2026-12-07": 376,
       "2026-12-08": 259,
       "2026-12-09": 402,
       "2026-12-10": 530,
-      "2026-12-11": 122
+      "2026-12-11": 124
     }
   },
   {
@@ -136,9 +136,9 @@
     "slug": "anime-bytes",
     "status": "degraded",
     "uptime": "98.88%",
-    "uptimeDay": "98.32%",
-    "uptimeWeek": "98.80%",
-    "uptimeMonth": "99.72%",
+    "uptimeDay": "97.91%",
+    "uptimeWeek": "98.74%",
+    "uptimeMonth": "99.71%",
     "uptimeYear": "99.83%",
     "time": 1995,
     "timeDay": 9985,
@@ -167,7 +167,7 @@
       "2026-10-20": 6,
       "2026-12-05": 38,
       "2026-12-08": 59,
-      "2026-12-11": 24
+      "2026-12-11": 30
     }
   },
   {
@@ -485,14 +485,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "74.60%",
-    "uptimeWeek": "74.05%",
-    "uptimeMonth": "94.03%",
+    "uptimeDay": "74.32%",
+    "uptimeWeek": "74.01%",
+    "uptimeMonth": "94.02%",
     "uptimeYear": "99.50%",
     "time": 1054,
-    "timeDay": 1116,
+    "timeDay": 1113,
     "timeWeek": 1052,
     "timeMonth": 1034,
     "timeYear": 1052,
@@ -504,7 +504,7 @@
       "2026-12-08": 357,
       "2026-12-09": 418,
       "2026-12-10": 418,
-      "2026-12-11": 80
+      "2026-12-11": 84
     }
   },
   {
