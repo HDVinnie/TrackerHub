@@ -4,25 +4,25 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "67.88%",
-    "uptimeWeek": "74.33%",
-    "uptimeMonth": "94.09%",
+    "uptimeDay": "67.82%",
+    "uptimeWeek": "74.51%",
+    "uptimeMonth": "94.13%",
     "uptimeYear": "99.51%",
     "time": 1040,
-    "timeDay": 1013,
+    "timeDay": 1015,
     "timeWeek": 1035,
     "timeMonth": 1032,
     "timeYear": 1045,
     "dailyMinutesDown": {
-      "2026-12-05": 220,
+      "2026-12-05": 202,
       "2026-12-06": 407,
       "2026-12-07": 376,
       "2026-12-08": 259,
       "2026-12-09": 402,
       "2026-12-10": 530,
-      "2026-12-11": 394
+      "2026-12-11": 395
     }
   },
   {
@@ -484,25 +484,25 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "74.22%",
-    "uptimeWeek": "74.22%",
-    "uptimeMonth": "94.07%",
+    "uptimeDay": "74.11%",
+    "uptimeWeek": "74.36%",
+    "uptimeMonth": "94.10%",
     "uptimeYear": "99.51%",
     "time": 1059,
-    "timeDay": 1045,
+    "timeDay": 1051,
     "timeWeek": 1047,
     "timeMonth": 1034,
     "timeYear": 1052,
     "dailyMinutesDown": {
-      "2026-12-05": 175,
+      "2026-12-05": 159,
       "2026-12-06": 440,
       "2026-12-07": 444,
       "2026-12-08": 357,
       "2026-12-09": 418,
       "2026-12-10": 418,
-      "2026-12-11": 347
+      "2026-12-11": 349
     }
   },
   {
@@ -821,9 +821,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "95.72%",
-    "uptimeWeek": "96.65%",
-    "uptimeMonth": "94.91%",
+    "uptimeDay": "96.11%",
+    "uptimeWeek": "96.71%",
+    "uptimeMonth": "94.92%",
     "uptimeYear": "99.58%",
     "time": 952,
     "timeDay": 929,
@@ -831,6 +831,7 @@
     "timeMonth": 966,
     "timeYear": 962,
     "dailyMinutesDown": {
+      "2026-11-10": 6,
       "2026-11-12": 19,
       "2026-11-13": 104,
       "2026-11-14": 25,
@@ -860,7 +861,7 @@
       "2026-12-08": 58,
       "2026-12-09": 54,
       "2026-12-10": 46,
-      "2026-12-11": 45
+      "2026-12-11": 39
     }
   },
   {
