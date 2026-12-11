@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "68.11%",
-    "uptimeWeek": "74.60%",
-    "uptimeMonth": "94.15%",
+    "uptimeDay": "68.02%",
+    "uptimeWeek": "74.48%",
+    "uptimeMonth": "94.13%",
     "uptimeYear": "99.51%",
     "time": 1039,
-    "timeDay": 1023,
+    "timeDay": 1017,
     "timeWeek": 1035,
     "timeMonth": 1033,
     "timeYear": 1045,
@@ -22,7 +22,7 @@
       "2026-12-08": 259,
       "2026-12-09": 402,
       "2026-12-10": 530,
-      "2026-12-11": 271
+      "2026-12-11": 283
     }
   },
   {
@@ -484,15 +484,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "76.74%",
-    "uptimeWeek": "74.41%",
-    "uptimeMonth": "94.11%",
+    "uptimeDay": "76.81%",
+    "uptimeWeek": "74.30%",
+    "uptimeMonth": "94.09%",
     "uptimeYear": "99.51%",
     "time": 1059,
-    "timeDay": 1097,
-    "timeWeek": 1050,
+    "timeDay": 1094,
+    "timeWeek": 1049,
     "timeMonth": 1034,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -502,7 +502,7 @@
       "2026-12-08": 357,
       "2026-12-09": 418,
       "2026-12-10": 418,
-      "2026-12-11": 216
+      "2026-12-11": 227
     }
   },
   {
@@ -871,10 +871,10 @@
     "slug": "nebulance",
     "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "97.29%",
-    "uptimeYear": "98.92%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "97.30%",
+    "uptimeYear": "98.93%",
     "time": 1261,
     "timeDay": 905,
     "timeWeek": 751,
@@ -928,8 +928,7 @@
       "2026-11-12": 162,
       "2026-11-18": 18,
       "2026-11-19": 824,
-      "2026-11-20": 176,
-      "2026-12-11": 7
+      "2026-11-20": 176
     }
   },
   {
@@ -1221,7 +1220,7 @@
     "status": "up",
     "uptime": "98.15%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.34%",
+    "uptimeWeek": "98.46%",
     "uptimeMonth": "96.84%",
     "uptimeYear": "96.45%",
     "time": 1653,
