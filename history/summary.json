@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "70.23%",
-    "uptimeWeek": "74.46%",
-    "uptimeMonth": "94.12%",
+    "uptimeDay": "71.10%",
+    "uptimeWeek": "74.58%",
+    "uptimeMonth": "94.15%",
     "uptimeYear": "99.51%",
     "time": 1039,
-    "timeDay": 1030,
-    "timeWeek": 1035,
+    "timeDay": 1034,
+    "timeWeek": 1036,
     "timeMonth": 1033,
     "timeYear": 1045,
     "dailyMinutesDown": {
@@ -23,7 +23,7 @@
       "2026-12-08": 259,
       "2026-12-09": 402,
       "2026-12-10": 530,
-      "2026-12-11": 202
+      "2026-12-11": 190
     }
   },
   {
@@ -487,13 +487,13 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "78.55%",
-    "uptimeWeek": "73.89%",
-    "uptimeMonth": "93.99%",
+    "uptimeDay": "77.85%",
+    "uptimeWeek": "73.79%",
+    "uptimeMonth": "93.97%",
     "uptimeYear": "99.50%",
     "time": 1054,
     "timeDay": 1105,
-    "timeWeek": 1051,
+    "timeWeek": 1052,
     "timeMonth": 1034,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -504,7 +504,7 @@
       "2026-12-08": 357,
       "2026-12-09": 418,
       "2026-12-10": 418,
-      "2026-12-11": 140
+      "2026-12-11": 150
     }
   },
   {
@@ -941,12 +941,12 @@
     "status": "up",
     "uptime": "99.75%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.95%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.80%",
     "uptimeYear": "99.31%",
     "time": 2029,
     "timeDay": 499,
-    "timeWeek": 2068,
+    "timeWeek": 1492,
     "timeMonth": 1232,
     "timeYear": 2186,
     "dailyMinutesDown": {
@@ -1222,12 +1222,12 @@
     "status": "up",
     "uptime": "98.15%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "95.69%",
+    "uptimeWeek": "95.78%",
     "uptimeMonth": "96.84%",
     "uptimeYear": "96.45%",
     "time": 1653,
     "timeDay": 693,
-    "timeWeek": 2846,
+    "timeWeek": 2829,
     "timeMonth": 2588,
     "timeYear": 1445,
     "dailyMinutesDown": {
