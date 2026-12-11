@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "70.03%",
-    "uptimeWeek": "74.55%",
-    "uptimeMonth": "94.14%",
+    "uptimeDay": "70.05%",
+    "uptimeWeek": "74.50%",
+    "uptimeMonth": "94.13%",
     "uptimeYear": "99.51%",
     "time": 1040,
     "timeDay": 1000,
-    "timeWeek": 1035,
+    "timeWeek": 1034,
     "timeMonth": 1032,
     "timeYear": 1045,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-08": 259,
       "2026-12-09": 402,
       "2026-12-10": 530,
-      "2026-12-11": 416
+      "2026-12-11": 422
     }
   },
   {
@@ -486,7 +486,7 @@
     "slug": "desi-torrents",
     "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "75.08%",
+    "uptimeDay": "75.48%",
     "uptimeWeek": "74.22%",
     "uptimeMonth": "94.07%",
     "uptimeYear": "99.51%",
