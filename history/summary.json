@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "67.84%",
-    "uptimeWeek": "73.56%",
-    "uptimeMonth": "93.92%",
+    "uptimeDay": "69.44%",
+    "uptimeWeek": "73.63%",
+    "uptimeMonth": "93.93%",
     "uptimeYear": "99.49%",
     "time": 1041,
-    "timeDay": 1002,
+    "timeDay": 1006,
     "timeWeek": 1034,
     "timeMonth": 1032,
     "timeYear": 1045,
@@ -23,7 +23,7 @@
       "2026-12-09": 402,
       "2026-12-10": 530,
       "2026-12-11": 416,
-      "2026-12-12": 150
+      "2026-12-12": 144
     }
   },
   {
@@ -136,12 +136,12 @@
     "slug": "anime-bytes",
     "status": "up",
     "uptime": "98.88%",
-    "uptimeDay": "98.45%",
+    "uptimeDay": "99.29%",
     "uptimeWeek": "98.82%",
     "uptimeMonth": "99.73%",
     "uptimeYear": "99.83%",
     "time": 1995,
-    "timeDay": 8089,
+    "timeDay": 5189,
     "timeWeek": 6726,
     "timeMonth": 3222,
     "timeYear": 1888,
@@ -488,9 +488,9 @@
     "status": "degraded",
     "uptime": "99.89%",
     "uptimeDay": "72.99%",
-    "uptimeWeek": "74.31%",
-    "uptimeMonth": "94.09%",
-    "uptimeYear": "99.51%",
+    "uptimeWeek": "74.13%",
+    "uptimeMonth": "94.05%",
+    "uptimeYear": "99.50%",
     "time": 1054,
     "timeDay": 1075,
     "timeWeek": 1053,
@@ -504,7 +504,7 @@
       "2026-12-09": 418,
       "2026-12-10": 418,
       "2026-12-11": 347,
-      "2026-12-12": 92
+      "2026-12-12": 110
     }
   },
   {
@@ -828,8 +828,8 @@
     "uptimeMonth": "94.80%",
     "uptimeYear": "99.57%",
     "time": 953,
-    "timeDay": 921,
-    "timeWeek": 947,
+    "timeDay": 925,
+    "timeWeek": 946,
     "timeMonth": 966,
     "timeYear": 961,
     "dailyMinutesDown": {
@@ -1007,7 +1007,7 @@
     "uptimeYear": "99.05%",
     "time": 1036,
     "timeDay": 787,
-    "timeWeek": 880,
+    "timeWeek": 838,
     "timeMonth": 989,
     "timeYear": 1060,
     "dailyMinutesDown": {
