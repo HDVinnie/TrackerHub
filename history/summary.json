@@ -485,26 +485,26 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "69.32%",
-    "uptimeWeek": "73.75%",
-    "uptimeMonth": "93.96%",
+    "uptimeDay": "69.18%",
+    "uptimeWeek": "73.95%",
+    "uptimeMonth": "94.01%",
     "uptimeYear": "99.50%",
     "time": 1054,
-    "timeDay": 1072,
+    "timeDay": 1071,
     "timeWeek": 1052,
     "timeMonth": 1035,
     "timeYear": 1053,
     "dailyMinutesDown": {
-      "2026-12-05": 50,
+      "2026-12-05": 27,
       "2026-12-06": 440,
       "2026-12-07": 444,
       "2026-12-08": 357,
       "2026-12-09": 418,
       "2026-12-10": 418,
       "2026-12-11": 347,
-      "2026-12-12": 172
+      "2026-12-12": 174
     }
   },
   {
@@ -1302,7 +1302,7 @@
     "time": 957,
     "timeDay": 943,
     "timeWeek": 874,
-    "timeMonth": 1295,
+    "timeMonth": 1296,
     "timeYear": 978,
     "dailyMinutesDown": {
       "2026-08-09": 36,
