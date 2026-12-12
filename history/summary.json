@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "61.01%",
-    "uptimeWeek": "72.51%",
-    "uptimeMonth": "93.68%",
+    "uptimeDay": "62.95%",
+    "uptimeWeek": "72.57%",
+    "uptimeMonth": "93.69%",
     "uptimeYear": "99.47%",
     "time": 1038,
-    "timeDay": 1010,
+    "timeDay": 1013,
     "timeWeek": 1032,
     "timeMonth": 1032,
     "timeYear": 1045,
@@ -22,7 +22,7 @@
       "2026-12-09": 402,
       "2026-12-10": 530,
       "2026-12-11": 416,
-      "2026-12-12": 428
+      "2026-12-12": 423
     }
   },
   {
@@ -484,16 +484,16 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "70.30%",
-    "uptimeWeek": "73.71%",
-    "uptimeMonth": "93.95%",
+    "uptimeDay": "72.15%",
+    "uptimeWeek": "73.75%",
+    "uptimeMonth": "93.96%",
     "uptimeYear": "99.50%",
     "time": 1054,
     "timeDay": 1072,
     "timeWeek": 1054,
-    "timeMonth": 1035,
+    "timeMonth": 1034,
     "timeYear": 1053,
     "dailyMinutesDown": {
       "2026-12-06": 357,
@@ -502,7 +502,7 @@
       "2026-12-09": 418,
       "2026-12-10": 418,
       "2026-12-11": 347,
-      "2026-12-12": 309
+      "2026-12-12": 305
     }
   },
   {
@@ -517,7 +517,7 @@
     "uptimeMonth": "99.96%",
     "uptimeYear": "89.05%",
     "time": 688,
-    "timeDay": 284,
+    "timeDay": 359,
     "timeWeek": 366,
     "timeMonth": 744,
     "timeYear": 740,
@@ -826,8 +826,8 @@
     "uptimeMonth": "94.80%",
     "uptimeYear": "99.57%",
     "time": 947,
-    "timeDay": 952,
-    "timeWeek": 949,
+    "timeDay": 958,
+    "timeWeek": 948,
     "timeMonth": 966,
     "timeYear": 962,
     "dailyMinutesDown": {
@@ -1088,7 +1088,7 @@
     "time": 928,
     "timeDay": 883,
     "timeWeek": 1085,
-    "timeMonth": 1377,
+    "timeMonth": 1381,
     "timeYear": 976,
     "dailyMinutesDown": {
       "2025-12-19": 37,
