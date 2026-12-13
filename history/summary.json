@@ -6,12 +6,12 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "60.81%",
-    "uptimeWeek": "71.53%",
-    "uptimeMonth": "93.45%",
+    "uptimeDay": "60.43%",
+    "uptimeWeek": "71.36%",
+    "uptimeMonth": "93.41%",
     "uptimeYear": "99.45%",
     "time": 1040,
-    "timeDay": 1020,
+    "timeDay": 1024,
     "timeWeek": 1028,
     "timeMonth": 1032,
     "timeYear": 1045,
@@ -23,7 +23,7 @@
       "2026-12-10": 530,
       "2026-12-11": 416,
       "2026-12-12": 597,
-      "2026-12-13": 180
+      "2026-12-13": 196
     }
   },
   {
@@ -485,13 +485,13 @@
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
     "status": "degraded",
-    "uptime": "99.89%",
-    "uptimeDay": "70.81%",
-    "uptimeWeek": "73.39%",
-    "uptimeMonth": "93.88%",
+    "uptime": "99.88%",
+    "uptimeDay": "70.35%",
+    "uptimeWeek": "73.22%",
+    "uptimeMonth": "93.84%",
     "uptimeYear": "99.49%",
     "time": 1059,
-    "timeDay": 1092,
+    "timeDay": 1097,
     "timeWeek": 1064,
     "timeMonth": 1036,
     "timeYear": 1053,
@@ -503,7 +503,7 @@
       "2026-12-10": 418,
       "2026-12-11": 347,
       "2026-12-12": 414,
-      "2026-12-13": 195
+      "2026-12-13": 211
     }
   },
   {
@@ -819,19 +819,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "93.37%",
-    "uptimeWeek": "94.87%",
-    "uptimeMonth": "94.74%",
-    "uptimeYear": "99.56%",
+    "uptimeDay": "93.83%",
+    "uptimeWeek": "94.85%",
+    "uptimeMonth": "94.79%",
+    "uptimeYear": "99.57%",
     "time": 950,
-    "timeDay": 994,
-    "timeWeek": 951,
+    "timeDay": 1000,
+    "timeWeek": 952,
     "timeMonth": 967,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-11-15": 56,
+      "2026-11-15": 32,
       "2026-11-16": 160,
       "2026-11-17": 67,
       "2026-11-18": 38,
@@ -859,7 +859,7 @@
       "2026-12-10": 46,
       "2026-12-11": 39,
       "2026-12-12": 159,
-      "2026-12-13": 67
+      "2026-12-13": 69
     }
   },
   {
