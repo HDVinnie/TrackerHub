@@ -491,7 +491,7 @@
     "time": 1054,
     "timeDay": 1064,
     "timeWeek": 1073,
-    "timeMonth": 1038,
+    "timeMonth": 1039,
     "timeYear": 1053,
     "dailyMinutesDown": {
       "2026-12-08": 83,
@@ -509,17 +509,17 @@
     "url": "$EMP",
     "icon": "$EMP_ICON",
     "slug": "empornium",
-    "status": "degraded",
+    "status": "up",
     "uptime": "97.45%",
-    "uptimeDay": "96.79%",
-    "uptimeWeek": "99.54%",
-    "uptimeMonth": "99.86%",
+    "uptimeDay": "96.20%",
+    "uptimeWeek": "99.46%",
+    "uptimeMonth": "99.84%",
     "uptimeYear": "89.04%",
-    "time": 750,
-    "timeDay": 4712,
-    "timeWeek": 2651,
-    "timeMonth": 1297,
-    "timeYear": 822,
+    "time": 751,
+    "timeDay": 4279,
+    "timeWeek": 2525,
+    "timeMonth": 1283,
+    "timeYear": 821,
     "dailyMinutesDown": {
       "2026-01-01": 97,
       "2025-12-31": 1440,
@@ -596,7 +596,7 @@
       "2026-11-14": 3,
       "2026-11-27": 15,
       "2026-12-14": 38,
-      "2026-12-15": 8
+      "2026-12-15": 16
     }
   },
   {
@@ -1299,7 +1299,7 @@
     "uptimeYear": "96.07%",
     "time": 959,
     "timeDay": 918,
-    "timeWeek": 870,
+    "timeWeek": 865,
     "timeMonth": 1277,
     "timeYear": 979,
     "dailyMinutesDown": {
