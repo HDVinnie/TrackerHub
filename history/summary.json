@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "64.19%",
-    "uptimeWeek": "70.00%",
-    "uptimeMonth": "93.10%",
+    "uptimeDay": "64.22%",
+    "uptimeWeek": "69.95%",
+    "uptimeMonth": "93.09%",
     "uptimeYear": "99.42%",
     "time": 1038,
-    "timeDay": 1028,
-    "timeWeek": 1022,
+    "timeDay": 1027,
+    "timeWeek": 1021,
     "timeMonth": 1031,
     "timeYear": 1045,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-12": 597,
       "2026-12-13": 472,
       "2026-12-14": 571,
-      "2026-12-15": 335
+      "2026-12-15": 340
     }
   },
   {
@@ -482,15 +482,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "70.65%",
-    "uptimeWeek": "72.46%",
-    "uptimeMonth": "93.66%",
+    "uptimeDay": "70.79%",
+    "uptimeWeek": "72.42%",
+    "uptimeMonth": "93.65%",
     "uptimeYear": "99.47%",
     "time": 1054,
-    "timeDay": 1057,
-    "timeWeek": 1073,
+    "timeDay": 1054,
+    "timeWeek": 1072,
     "timeMonth": 1039,
     "timeYear": 1053,
     "dailyMinutesDown": {
@@ -501,7 +501,7 @@
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
-      "2026-12-15": 222
+      "2026-12-15": 226
     }
   },
   {
@@ -511,12 +511,12 @@
     "slug": "empornium",
     "status": "up",
     "uptime": "97.45%",
-    "uptimeDay": "98.06%",
+    "uptimeDay": "98.47%",
     "uptimeWeek": "99.46%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "89.04%",
     "time": 751,
-    "timeDay": 3326,
+    "timeDay": 1152,
     "timeWeek": 2147,
     "timeMonth": 1249,
     "timeYear": 820,
@@ -826,8 +826,8 @@
     "uptimeMonth": "94.98%",
     "uptimeYear": "99.58%",
     "time": 952,
-    "timeDay": 970,
-    "timeWeek": 966,
+    "timeDay": 969,
+    "timeWeek": 965,
     "timeMonth": 962,
     "timeYear": 963,
     "dailyMinutesDown": {
