@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "60.78%",
-    "uptimeWeek": "69.88%",
-    "uptimeMonth": "93.07%",
+    "uptimeDay": "62.14%",
+    "uptimeWeek": "70.00%",
+    "uptimeMonth": "93.10%",
     "uptimeYear": "99.42%",
     "time": 1038,
-    "timeDay": 1029,
-    "timeWeek": 1021,
+    "timeDay": 1030,
+    "timeWeek": 1022,
     "timeMonth": 1031,
     "timeYear": 1045,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-12": 597,
       "2026-12-13": 472,
       "2026-12-14": 571,
-      "2026-12-15": 348
+      "2026-12-15": 335
     }
   },
   {
@@ -484,9 +484,9 @@
     "slug": "desi-torrents",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "67.36%",
-    "uptimeWeek": "72.35%",
-    "uptimeMonth": "93.64%",
+    "uptimeDay": "68.77%",
+    "uptimeWeek": "72.28%",
+    "uptimeMonth": "93.62%",
     "uptimeYear": "99.47%",
     "time": 1054,
     "timeDay": 1059,
@@ -494,14 +494,14 @@
     "timeMonth": 1039,
     "timeYear": 1053,
     "dailyMinutesDown": {
-      "2026-12-08": 17,
+      "2026-12-08": 37,
       "2026-12-09": 418,
       "2026-12-10": 418,
       "2026-12-11": 347,
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
-      "2026-12-15": 233
+      "2026-12-15": 220
     }
   },
   {
@@ -997,12 +997,12 @@
     "slug": "orpheus",
     "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "98.95%",
+    "uptimeDay": "99.27%",
     "uptimeWeek": "99.85%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.05%",
     "time": 1039,
-    "timeDay": 918,
+    "timeDay": 901,
     "timeWeek": 878,
     "timeMonth": 995,
     "timeYear": 1059,
@@ -1087,7 +1087,7 @@
     "timeDay": 832,
     "timeWeek": 972,
     "timeMonth": 1423,
-    "timeYear": 978,
+    "timeYear": 977,
     "dailyMinutesDown": {
       "2025-12-19": 37,
       "2025-12-24": 36,
@@ -1297,7 +1297,7 @@
     "uptimeMonth": "99.36%",
     "uptimeYear": "96.07%",
     "time": 959,
-    "timeDay": 871,
+    "timeDay": 1000,
     "timeWeek": 868,
     "timeMonth": 1277,
     "timeYear": 979,
