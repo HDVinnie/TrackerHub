@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "60.28%",
-    "uptimeWeek": "69.84%",
-    "uptimeMonth": "93.06%",
+    "uptimeDay": "59.58%",
+    "uptimeWeek": "69.74%",
+    "uptimeMonth": "93.04%",
     "uptimeYear": "99.42%",
     "time": 1038,
     "timeDay": 1032,
@@ -22,7 +22,7 @@
       "2026-12-12": 597,
       "2026-12-13": 472,
       "2026-12-14": 571,
-      "2026-12-15": 319
+      "2026-12-15": 329
     }
   },
   {
@@ -484,9 +484,9 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "66.63%",
-    "uptimeWeek": "72.42%",
-    "uptimeMonth": "93.65%",
+    "uptimeDay": "65.95%",
+    "uptimeWeek": "72.32%",
+    "uptimeMonth": "93.63%",
     "uptimeYear": "99.47%",
     "time": 1054,
     "timeDay": 1063,
@@ -501,7 +501,7 @@
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
-      "2026-12-15": 207
+      "2026-12-15": 217
     }
   },
   {
@@ -819,19 +819,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.91%",
-    "uptimeDay": "96.03%",
-    "uptimeWeek": "94.00%",
-    "uptimeMonth": "94.98%",
+    "uptimeDay": "95.82%",
+    "uptimeWeek": "93.97%",
+    "uptimeMonth": "95.01%",
     "uptimeYear": "99.58%",
     "time": 952,
-    "timeDay": 977,
-    "timeWeek": 966,
+    "timeDay": 979,
+    "timeWeek": 967,
     "timeMonth": 962,
     "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-11-19": 83,
+      "2026-11-19": 67,
       "2026-11-20": 45,
       "2026-11-21": 20,
       "2026-11-22": 15,
@@ -857,7 +857,7 @@
       "2026-12-12": 159,
       "2026-12-13": 111,
       "2026-12-14": 119,
-      "2026-12-15": 57
+      "2026-12-15": 60
     }
   },
   {
@@ -1085,7 +1085,7 @@
     "uptimeYear": "99.61%",
     "time": 938,
     "timeDay": 832,
-    "timeWeek": 953,
+    "timeWeek": 972,
     "timeMonth": 1423,
     "timeYear": 978,
     "dailyMinutesDown": {
