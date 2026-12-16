@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "72.75%",
-    "uptimeWeek": "69.46%",
-    "uptimeMonth": "92.97%",
+    "uptimeDay": "72.29%",
+    "uptimeWeek": "69.39%",
+    "uptimeMonth": "92.96%",
     "uptimeYear": "99.41%",
     "time": 1039,
     "timeDay": 1035,
@@ -22,7 +22,7 @@
       "2026-12-13": 472,
       "2026-12-14": 571,
       "2026-12-15": 439,
-      "2026-12-16": 53
+      "2026-12-16": 60
     }
   },
   {
@@ -481,14 +481,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "81.05%",
-    "uptimeWeek": "72.37%",
-    "uptimeMonth": "93.64%",
+    "uptimeDay": "81.41%",
+    "uptimeWeek": "72.42%",
+    "uptimeMonth": "93.65%",
     "uptimeYear": "99.47%",
     "time": 1059,
-    "timeDay": 1056,
+    "timeDay": 1057,
     "timeWeek": 1073,
     "timeMonth": 1040,
     "timeYear": 1053,
@@ -500,7 +500,7 @@
       "2026-12-13": 431,
       "2026-12-14": 507,
       "2026-12-15": 285,
-      "2026-12-16": 38
+      "2026-12-16": 33
     }
   },
   {
@@ -818,14 +818,14 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.91%",
-    "uptimeDay": "92.98%",
-    "uptimeWeek": "94.09%",
-    "uptimeMonth": "94.96%",
+    "uptimeDay": "93.27%",
+    "uptimeWeek": "94.13%",
+    "uptimeMonth": "94.97%",
     "uptimeYear": "99.58%",
-    "time": 952,
-    "timeDay": 946,
+    "time": 953,
+    "timeDay": 948,
     "timeWeek": 964,
     "timeMonth": 961,
     "timeYear": 963,
@@ -857,7 +857,7 @@
       "2026-12-13": 111,
       "2026-12-14": 119,
       "2026-12-15": 94,
-      "2026-12-16": 7
+      "2026-12-16": 3
     }
   },
   {
@@ -1086,7 +1086,7 @@
     "time": 940,
     "timeDay": 781,
     "timeWeek": 884,
-    "timeMonth": 1425,
+    "timeMonth": 1430,
     "timeYear": 978,
     "dailyMinutesDown": {
       "2025-12-19": 37,
