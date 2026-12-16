@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "73.71%",
-    "uptimeWeek": "69.67%",
-    "uptimeMonth": "93.02%",
+    "uptimeDay": "74.07%",
+    "uptimeWeek": "69.72%",
+    "uptimeMonth": "93.03%",
     "uptimeYear": "99.42%",
     "time": 1039,
-    "timeDay": 1037,
-    "timeWeek": 1022,
+    "timeDay": 1038,
+    "timeWeek": 1023,
     "timeMonth": 1032,
     "timeYear": 1045,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-13": 472,
       "2026-12-14": 571,
       "2026-12-15": 439,
-      "2026-12-16": 71
+      "2026-12-16": 66
     }
   },
   {
@@ -481,26 +481,26 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "82.41%",
-    "uptimeWeek": "72.42%",
-    "uptimeMonth": "93.62%",
+    "uptimeDay": "82.30%",
+    "uptimeWeek": "72.40%",
+    "uptimeMonth": "93.65%",
     "uptimeYear": "99.47%",
     "time": 1059,
-    "timeDay": 1056,
+    "timeDay": 1057,
     "timeWeek": 1071,
     "timeMonth": 1040,
     "timeYear": 1053,
     "dailyMinutesDown": {
-      "2026-12-09": 342,
+      "2026-12-09": 325,
       "2026-12-10": 418,
       "2026-12-11": 347,
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
       "2026-12-15": 285,
-      "2026-12-16": 50
+      "2026-12-16": 52
     }
   },
   {
@@ -818,15 +818,15 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.91%",
-    "uptimeDay": "93.06%",
-    "uptimeWeek": "94.10%",
-    "uptimeMonth": "94.96%",
+    "uptimeDay": "93.28%",
+    "uptimeWeek": "94.14%",
+    "uptimeMonth": "94.97%",
     "uptimeYear": "99.58%",
     "time": 953,
-    "timeDay": 939,
-    "timeWeek": 963,
+    "timeDay": 942,
+    "timeWeek": 964,
     "timeMonth": 961,
     "timeYear": 963,
     "dailyMinutesDown": {
@@ -857,7 +857,7 @@
       "2026-12-13": 111,
       "2026-12-14": 119,
       "2026-12-15": 94,
-      "2026-12-16": 6
+      "2026-12-16": 2
     }
   },
   {
