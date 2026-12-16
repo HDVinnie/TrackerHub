@@ -4,16 +4,16 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "68.63%",
-    "uptimeWeek": "69.34%",
-    "uptimeMonth": "92.95%",
+    "uptimeDay": "69.40%",
+    "uptimeWeek": "69.45%",
+    "uptimeMonth": "92.97%",
     "uptimeYear": "99.41%",
     "time": 1037,
-    "timeDay": 1043,
-    "timeWeek": 1022,
-    "timeMonth": 1032,
+    "timeDay": 1045,
+    "timeWeek": 1023,
+    "timeMonth": 1033,
     "timeYear": 1045,
     "dailyMinutesDown": {
       "2026-12-10": 247,
@@ -22,7 +22,7 @@
       "2026-12-13": 472,
       "2026-12-14": 571,
       "2026-12-15": 439,
-      "2026-12-16": 347
+      "2026-12-16": 336
     }
   },
   {
@@ -39,7 +39,7 @@
     "time": 3774,
     "timeDay": 1467,
     "timeWeek": 3460,
-    "timeMonth": 2214,
+    "timeMonth": 2221,
     "timeYear": 3820,
     "dailyMinutesDown": {
       "2026-01-02": 1376,
@@ -269,16 +269,16 @@
     "url": "$ACM",
     "icon": "$ACM_ICON",
     "slug": "asian-cinema",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.68%",
-    "time": 1310,
-    "timeDay": 697,
-    "timeWeek": 783,
-    "timeMonth": 1090,
+    "time": 1311,
+    "timeDay": 974,
+    "timeWeek": 850,
+    "timeMonth": 1095,
     "timeYear": 1244,
     "dailyMinutesDown": {
       "2025-12-28": 69,
@@ -317,7 +317,8 @@
       "2026-10-10": 37,
       "2026-10-13": 15,
       "2026-10-30": 19,
-      "2026-11-01": 127
+      "2026-11-01": 127,
+      "2026-12-16": 2
     }
   },
   {
@@ -481,14 +482,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "74.83%",
-    "uptimeWeek": "72.68%",
-    "uptimeMonth": "93.71%",
+    "uptimeDay": "75.55%",
+    "uptimeWeek": "72.78%",
+    "uptimeMonth": "93.74%",
     "uptimeYear": "99.48%",
-    "time": 1055,
-    "timeDay": 1069,
+    "time": 1054,
+    "timeDay": 1071,
     "timeWeek": 1072,
     "timeMonth": 1042,
     "timeYear": 1053,
@@ -500,7 +501,7 @@
       "2026-12-13": 431,
       "2026-12-14": 507,
       "2026-12-15": 285,
-      "2026-12-16": 296
+      "2026-12-16": 286
     }
   },
   {
@@ -641,7 +642,7 @@
     "timeDay": 761,
     "timeWeek": 705,
     "timeMonth": 760,
-    "timeYear": 1447,
+    "timeYear": 1444,
     "dailyMinutesDown": {
       "2025-12-30": 17,
       "2026-01-27": 586,
@@ -772,7 +773,7 @@
     "time": 1381,
     "timeDay": 758,
     "timeWeek": 1340,
-    "timeMonth": 1366,
+    "timeMonth": 1367,
     "timeYear": 1367,
     "dailyMinutesDown": {
       "2026-02-27": 69,
@@ -818,14 +819,14 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.91%",
-    "uptimeDay": "93.42%",
-    "uptimeWeek": "93.80%",
-    "uptimeMonth": "94.95%",
+    "uptimeDay": "94.06%",
+    "uptimeWeek": "93.90%",
+    "uptimeMonth": "94.97%",
     "uptimeYear": "99.58%",
     "time": 955,
-    "timeDay": 958,
+    "timeDay": 960,
     "timeWeek": 967,
     "timeMonth": 962,
     "timeYear": 963,
@@ -856,7 +857,7 @@
       "2026-12-13": 111,
       "2026-12-14": 119,
       "2026-12-15": 94,
-      "2026-12-16": 58
+      "2026-12-16": 49
     }
   },
   {
@@ -940,7 +941,7 @@
     "time": 2034,
     "timeDay": 2552,
     "timeWeek": 861,
-    "timeMonth": 1229,
+    "timeMonth": 1226,
     "timeYear": 2180,
     "dailyMinutesDown": {
       "2026-03-22": 15,
