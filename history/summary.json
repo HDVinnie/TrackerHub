@@ -7,8 +7,8 @@
     "status": "degraded",
     "uptime": "99.87%",
     "uptimeDay": "72.44%",
-    "uptimeWeek": "69.46%",
-    "uptimeMonth": "92.97%",
+    "uptimeWeek": "69.40%",
+    "uptimeMonth": "92.96%",
     "uptimeYear": "99.41%",
     "time": 1038,
     "timeDay": 1044,
@@ -22,7 +22,7 @@
       "2026-12-13": 472,
       "2026-12-14": 571,
       "2026-12-15": 439,
-      "2026-12-16": 335
+      "2026-12-16": 341
     }
   },
   {
@@ -334,7 +334,7 @@
     "time": 1933,
     "timeDay": 679,
     "timeWeek": 1434,
-    "timeMonth": 3583,
+    "timeMonth": 3634,
     "timeYear": 2279,
     "dailyMinutesDown": {
       "2025-12-23": 17,
@@ -453,7 +453,7 @@
     "time": 952,
     "timeDay": 456,
     "timeWeek": 500,
-    "timeMonth": 540,
+    "timeMonth": 537,
     "timeYear": 941,
     "dailyMinutesDown": {
       "2025-12-17": 204,
@@ -484,7 +484,7 @@
     "status": "up",
     "uptime": "99.88%",
     "uptimeDay": "76.42%",
-    "uptimeWeek": "72.56%",
+    "uptimeWeek": "72.62%",
     "uptimeMonth": "93.68%",
     "uptimeYear": "99.47%",
     "time": 1054,
@@ -826,7 +826,7 @@
     "uptimeYear": "99.58%",
     "time": 949,
     "timeDay": 965,
-    "timeWeek": 968,
+    "timeWeek": 967,
     "timeMonth": 962,
     "timeYear": 963,
     "dailyMinutesDown": {
@@ -941,7 +941,7 @@
     "time": 2034,
     "timeDay": 607,
     "timeWeek": 861,
-    "timeMonth": 1244,
+    "timeMonth": 1252,
     "timeYear": 2180,
     "dailyMinutesDown": {
       "2026-03-22": 15,
@@ -1215,17 +1215,17 @@
     "url": "$RED",
     "icon": "$RED_ICON",
     "slug": "redacted",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.16%",
-    "uptimeDay": "94.79%",
-    "uptimeWeek": "99.26%",
-    "uptimeMonth": "96.67%",
+    "uptimeDay": "94.62%",
+    "uptimeWeek": "99.23%",
+    "uptimeMonth": "96.66%",
     "uptimeYear": "96.44%",
-    "time": 1640,
-    "timeDay": 2983,
-    "timeWeek": 1650,
-    "timeMonth": 2633,
-    "timeYear": 1460,
+    "time": 1639,
+    "timeDay": 2576,
+    "timeWeek": 1580,
+    "timeMonth": 2614,
+    "timeYear": 1459,
     "dailyMinutesDown": {
       "2026-02-13": 86,
       "2026-02-12": 105,
@@ -1283,7 +1283,7 @@
       "2026-12-04": 299,
       "2026-12-07": 84,
       "2026-12-08": 51,
-      "2026-12-16": 75
+      "2026-12-16": 77
     }
   },
   {
