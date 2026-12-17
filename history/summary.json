@@ -6,23 +6,23 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "77.62%",
-    "uptimeWeek": "69.92%",
-    "uptimeMonth": "93.08%",
+    "uptimeDay": "78.06%",
+    "uptimeWeek": "69.82%",
+    "uptimeMonth": "93.05%",
     "uptimeYear": "99.42%",
     "time": 1040,
     "timeDay": 1026,
-    "timeWeek": 1022,
+    "timeWeek": 1021,
     "timeMonth": 1032,
     "timeYear": 1045,
     "dailyMinutesDown": {
-      "2026-12-11": 294,
+      "2026-12-11": 311,
       "2026-12-12": 597,
       "2026-12-13": 472,
       "2026-12-14": 571,
       "2026-12-15": 439,
       "2026-12-16": 370,
-      "2026-12-17": 287
+      "2026-12-17": 281
     }
   },
   {
@@ -397,17 +397,17 @@
     "url": "$BLU",
     "icon": "$BLU_ICON",
     "slug": "blutopia",
-    "status": "up",
+    "status": "down",
     "uptime": "98.82%",
-    "uptimeDay": "97.98%",
-    "uptimeWeek": "99.71%",
-    "uptimeMonth": "99.93%",
+    "uptimeDay": "98.74%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.67%",
-    "time": 686,
-    "timeDay": 396,
-    "timeWeek": 423,
-    "timeMonth": 466,
-    "timeYear": 654,
+    "time": 685,
+    "timeDay": 356,
+    "timeWeek": 399,
+    "timeMonth": 457,
+    "timeYear": 652,
     "dailyMinutesDown": {
       "2025-12-18": 78,
       "2025-12-19": 37,
@@ -437,7 +437,7 @@
       "2026-10-19": 21,
       "2026-10-21": 180,
       "2026-10-25": 22,
-      "2026-12-17": 29
+      "2026-12-17": 18
     }
   },
   {
@@ -483,9 +483,9 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "77.22%",
-    "uptimeWeek": "73.27%",
-    "uptimeMonth": "93.69%",
+    "uptimeDay": "76.81%",
+    "uptimeWeek": "73.23%",
+    "uptimeMonth": "93.67%",
     "uptimeYear": "99.47%",
     "time": 1054,
     "timeDay": 1057,
@@ -500,7 +500,7 @@
       "2026-12-14": 507,
       "2026-12-15": 285,
       "2026-12-16": 329,
-      "2026-12-17": 260
+      "2026-12-17": 266
     }
   },
   {
@@ -774,7 +774,7 @@
     "timeDay": 393,
     "timeWeek": 1305,
     "timeMonth": 1422,
-    "timeYear": 1359,
+    "timeYear": 1358,
     "dailyMinutesDown": {
       "2026-02-27": 69,
       "2026-02-28": 43,
