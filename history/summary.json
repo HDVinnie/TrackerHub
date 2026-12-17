@@ -7,9 +7,9 @@
     "status": "degraded",
     "uptime": "99.87%",
     "uptimeDay": "77.35%",
-    "uptimeWeek": "70.07%",
-    "uptimeMonth": "93.11%",
-    "uptimeYear": "99.43%",
+    "uptimeWeek": "69.96%",
+    "uptimeMonth": "93.09%",
+    "uptimeYear": "99.42%",
     "time": 1040,
     "timeDay": 1029,
     "timeWeek": 1022,
@@ -22,7 +22,7 @@
       "2026-12-14": 571,
       "2026-12-15": 439,
       "2026-12-16": 370,
-      "2026-12-17": 209
+      "2026-12-17": 220
     }
   },
   {
@@ -483,8 +483,8 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "78.34%",
-    "uptimeWeek": "73.54%",
-    "uptimeMonth": "93.64%",
+    "uptimeWeek": "73.43%",
+    "uptimeMonth": "93.62%",
     "uptimeYear": "99.47%",
     "time": 1054,
     "timeDay": 1055,
@@ -499,7 +499,7 @@
       "2026-12-14": 507,
       "2026-12-15": 285,
       "2026-12-16": 329,
-      "2026-12-17": 182
+      "2026-12-17": 193
     }
   },
   {
@@ -507,11 +507,11 @@
     "url": "$EMP",
     "icon": "$EMP_ICON",
     "slug": "empornium",
-    "status": "up",
+    "status": "down",
     "uptime": "97.45%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.46%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "99.81%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.83%",
     "uptimeYear": "89.04%",
     "time": 751,
     "timeDay": 217,
@@ -594,7 +594,8 @@
       "2026-11-14": 3,
       "2026-11-27": 15,
       "2026-12-14": 38,
-      "2026-12-15": 16
+      "2026-12-15": 16,
+      "2026-12-17": 3
     }
   },
   {
@@ -818,14 +819,14 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "93.38%",
-    "uptimeWeek": "93.35%",
-    "uptimeMonth": "94.96%",
+    "uptimeDay": "92.82%",
+    "uptimeWeek": "93.27%",
+    "uptimeMonth": "94.95%",
     "uptimeYear": "99.58%",
     "time": 952,
-    "timeDay": 959,
+    "timeDay": 958,
     "timeWeek": 965,
     "timeMonth": 962,
     "timeYear": 963,
@@ -855,7 +856,7 @@
       "2026-12-14": 119,
       "2026-12-15": 94,
       "2026-12-16": 46,
-      "2026-12-17": 71
+      "2026-12-17": 79
     }
   },
   {
@@ -1082,7 +1083,7 @@
     "uptimeMonth": "99.58%",
     "uptimeYear": "99.61%",
     "time": 944,
-    "timeDay": 861,
+    "timeDay": 1018,
     "timeWeek": 858,
     "timeMonth": 1364,
     "timeYear": 980,
