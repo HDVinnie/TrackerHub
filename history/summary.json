@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "78.29%",
-    "uptimeWeek": "69.27%",
-    "uptimeMonth": "92.93%",
+    "uptimeDay": "78.33%",
+    "uptimeWeek": "69.13%",
+    "uptimeMonth": "92.90%",
     "uptimeYear": "99.41%",
     "time": 1040,
-    "timeDay": 1033,
+    "timeDay": 1031,
     "timeWeek": 1024,
     "timeMonth": 1032,
     "timeYear": 1045,
@@ -23,7 +23,7 @@
       "2026-12-14": 571,
       "2026-12-15": 439,
       "2026-12-16": 370,
-      "2026-12-17": 102
+      "2026-12-17": 116
     }
   },
   {
@@ -481,15 +481,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "77.71%",
-    "uptimeWeek": "73.91%",
-    "uptimeMonth": "93.67%",
+    "uptimeDay": "77.82%",
+    "uptimeWeek": "73.79%",
+    "uptimeMonth": "93.64%",
     "uptimeYear": "99.47%",
-    "time": 1056,
-    "timeDay": 1068,
-    "timeWeek": 1074,
+    "time": 1055,
+    "timeDay": 1066,
+    "timeWeek": 1073,
     "timeMonth": 1043,
     "timeYear": 1053,
     "dailyMinutesDown": {
@@ -500,7 +500,7 @@
       "2026-12-14": 507,
       "2026-12-15": 285,
       "2026-12-16": 329,
-      "2026-12-17": 112
+      "2026-12-17": 125
     }
   },
   {
@@ -996,16 +996,16 @@
     "url": "$OPS",
     "icon": "$OPS_ICON",
     "slug": "orpheus",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "99.92%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "99.06%",
     "time": 1017,
-    "timeDay": 987,
-    "timeWeek": 886,
-    "timeMonth": 996,
+    "timeDay": 896,
+    "timeWeek": 874,
+    "timeMonth": 992,
     "timeYear": 1059,
     "dailyMinutesDown": {
       "2026-07-16": 97,
@@ -1071,7 +1071,7 @@
       "2026-11-12": 15,
       "2026-11-30": 16,
       "2026-12-14": 15,
-      "2026-12-17": 3
+      "2026-12-17": 15
     }
   },
   {
