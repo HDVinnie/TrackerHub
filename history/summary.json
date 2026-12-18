@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "68.92%",
-    "uptimeWeek": "71.16%",
-    "uptimeMonth": "93.36%",
+    "uptimeDay": "68.45%",
+    "uptimeWeek": "71.09%",
+    "uptimeMonth": "93.35%",
     "uptimeYear": "99.45%",
     "time": 1040,
     "timeDay": 1024,
@@ -22,7 +22,7 @@
       "2026-12-15": 439,
       "2026-12-16": 370,
       "2026-12-17": 431,
-      "2026-12-18": 133
+      "2026-12-18": 139
     }
   },
   {
@@ -174,16 +174,16 @@
     "url": "$ATH",
     "icon": "$ATH_ICON",
     "slug": "anthelion",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.34%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "99.73%",
     "uptimeYear": "97.33%",
-    "time": 1160,
-    "timeDay": 857,
-    "timeWeek": 906,
-    "timeMonth": 1308,
+    "time": 1161,
+    "timeDay": 966,
+    "timeWeek": 917,
+    "timeMonth": 1305,
     "timeYear": 1195,
     "dailyMinutesDown": {
       "2025-12-19": 38,
@@ -260,7 +260,8 @@
       "2026-11-23": 18,
       "2026-12-02": 47,
       "2026-12-06": 28,
-      "2026-12-10": 23
+      "2026-12-10": 23,
+      "2026-12-18": 2
     }
   },
   {
@@ -481,10 +482,10 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "77.43%",
-    "uptimeWeek": "73.59%",
-    "uptimeMonth": "93.70%",
-    "uptimeYear": "99.48%",
+    "uptimeDay": "76.96%",
+    "uptimeWeek": "73.52%",
+    "uptimeMonth": "93.69%",
+    "uptimeYear": "99.47%",
     "time": 1057,
     "timeDay": 1054,
     "timeWeek": 1065,
@@ -498,7 +499,7 @@
       "2026-12-15": 285,
       "2026-12-16": 329,
       "2026-12-17": 331,
-      "2026-12-18": 118
+      "2026-12-18": 125
     }
   },
   {
@@ -1292,7 +1293,7 @@
     "uptime": "99.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.48%",
+    "uptimeMonth": "99.50%",
     "uptimeYear": "96.07%",
     "time": 960,
     "timeDay": 772,
