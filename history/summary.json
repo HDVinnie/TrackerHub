@@ -4,11 +4,11 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "66.93%",
-    "uptimeWeek": "70.39%",
-    "uptimeMonth": "93.19%",
+    "uptimeDay": "67.31%",
+    "uptimeWeek": "70.44%",
+    "uptimeMonth": "93.20%",
     "uptimeYear": "99.43%",
     "time": 1039,
     "timeDay": 1023,
@@ -23,7 +23,7 @@
       "2026-12-15": 439,
       "2026-12-16": 370,
       "2026-12-17": 431,
-      "2026-12-18": 105
+      "2026-12-18": 100
     }
   },
   {
@@ -482,9 +482,9 @@
     "slug": "desi-torrents",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "75.50%",
-    "uptimeWeek": "73.30%",
-    "uptimeMonth": "93.69%",
+    "uptimeDay": "76.38%",
+    "uptimeWeek": "73.37%",
+    "uptimeMonth": "93.62%",
     "uptimeYear": "99.47%",
     "time": 1059,
     "timeDay": 1059,
@@ -492,15 +492,15 @@
     "timeMonth": 1044,
     "timeYear": 1054,
     "dailyMinutesDown": {
+      "2026-12-10": 61,
       "2026-12-11": 347,
-      "2026-12-10": 24,
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
       "2026-12-15": 285,
       "2026-12-16": 329,
       "2026-12-17": 331,
-      "2026-12-18": 92
+      "2026-12-18": 86
     }
   },
   {
@@ -633,7 +633,7 @@
     "slug": "gazelle-games",
     "status": "up",
     "uptime": "99.26%",
-    "uptimeDay": "96.26%",
+    "uptimeDay": "96.73%",
     "uptimeWeek": "99.00%",
     "uptimeMonth": "99.73%",
     "uptimeYear": "98.78%",
