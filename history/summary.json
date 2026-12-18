@@ -6,10 +6,10 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "77.92%",
-    "uptimeWeek": "71.19%",
-    "uptimeMonth": "93.37%",
-    "uptimeYear": "99.45%",
+    "uptimeDay": "77.86%",
+    "uptimeWeek": "71.00%",
+    "uptimeMonth": "93.33%",
+    "uptimeYear": "99.44%",
     "time": 1038,
     "timeDay": 1023,
     "timeWeek": 1024,
@@ -22,7 +22,7 @@
       "2026-12-15": 439,
       "2026-12-16": 370,
       "2026-12-17": 431,
-      "2026-12-18": 287
+      "2026-12-18": 307
     }
   },
   {
@@ -481,12 +481,12 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "81.28%",
-    "uptimeWeek": "74.54%",
-    "uptimeMonth": "93.64%",
+    "uptimeDay": "79.89%",
+    "uptimeWeek": "74.34%",
+    "uptimeMonth": "93.59%",
     "uptimeYear": "99.47%",
     "time": 1054,
-    "timeDay": 1066,
+    "timeDay": 1062,
     "timeWeek": 1069,
     "timeMonth": 1044,
     "timeYear": 1054,
@@ -498,7 +498,7 @@
       "2026-12-15": 285,
       "2026-12-16": 329,
       "2026-12-17": 331,
-      "2026-12-18": 265
+      "2026-12-18": 284
     }
   },
   {
@@ -817,19 +817,18 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "95.31%",
-    "uptimeWeek": "92.94%",
-    "uptimeMonth": "94.87%",
-    "uptimeYear": "99.57%",
+    "uptimeDay": "95.11%",
+    "uptimeWeek": "92.91%",
+    "uptimeMonth": "94.91%",
+    "uptimeYear": "99.58%",
     "time": 951,
-    "timeDay": 923,
+    "timeDay": 925,
     "timeWeek": 961,
     "timeMonth": 959,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-11-23": 20,
       "2026-11-24": 84,
       "2026-11-25": 113,
       "2026-11-26": 54,
@@ -854,7 +853,7 @@
       "2026-12-15": 94,
       "2026-12-16": 46,
       "2026-12-17": 117,
-      "2026-12-18": 67
+      "2026-12-18": 70
     }
   },
   {
