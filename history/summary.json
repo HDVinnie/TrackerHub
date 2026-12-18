@@ -4,11 +4,11 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "70.25%",
-    "uptimeWeek": "71.19%",
-    "uptimeMonth": "93.37%",
+    "uptimeDay": "70.72%",
+    "uptimeWeek": "71.24%",
+    "uptimeMonth": "93.38%",
     "uptimeYear": "99.45%",
     "time": 1040,
     "timeDay": 1024,
@@ -22,7 +22,7 @@
       "2026-12-15": 439,
       "2026-12-16": 370,
       "2026-12-17": 431,
-      "2026-12-18": 221
+      "2026-12-18": 216
     }
   },
   {
@@ -479,15 +479,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "76.15%",
-    "uptimeWeek": "73.71%",
-    "uptimeMonth": "93.65%",
+    "uptimeDay": "76.94%",
+    "uptimeWeek": "73.75%",
+    "uptimeMonth": "93.66%",
     "uptimeYear": "99.47%",
     "time": 1054,
-    "timeDay": 1049,
-    "timeWeek": 1065,
+    "timeDay": 1056,
+    "timeWeek": 1066,
     "timeMonth": 1043,
     "timeYear": 1053,
     "dailyMinutesDown": {
@@ -498,7 +498,7 @@
       "2026-12-15": 285,
       "2026-12-16": 329,
       "2026-12-17": 331,
-      "2026-12-18": 210
+      "2026-12-18": 206
     }
   },
   {
@@ -819,16 +819,17 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "91.58%",
-    "uptimeWeek": "92.89%",
-    "uptimeMonth": "94.90%",
-    "uptimeYear": "99.58%",
+    "uptimeDay": "91.97%",
+    "uptimeWeek": "92.94%",
+    "uptimeMonth": "94.87%",
+    "uptimeYear": "99.57%",
     "time": 950,
     "timeDay": 938,
     "timeWeek": 962,
     "timeMonth": 959,
     "timeYear": 962,
     "dailyMinutesDown": {
+      "2026-11-23": 20,
       "2026-11-24": 84,
       "2026-11-25": 113,
       "2026-11-26": 54,
@@ -853,7 +854,7 @@
       "2026-12-15": 94,
       "2026-12-16": 46,
       "2026-12-17": 117,
-      "2026-12-18": 73
+      "2026-12-18": 67
     }
   },
   {
