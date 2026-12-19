@@ -477,19 +477,19 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "79.92%",
-    "uptimeWeek": "74.28%",
-    "uptimeMonth": "93.57%",
-    "uptimeYear": "99.46%",
+    "uptimeDay": "79.83%",
+    "uptimeWeek": "74.35%",
+    "uptimeMonth": "93.62%",
+    "uptimeYear": "99.47%",
     "time": 1059,
-    "timeDay": 1049,
+    "timeDay": 1054,
     "timeWeek": 1065,
     "timeMonth": 1046,
     "timeYear": 1054,
     "dailyMinutesDown": {
-      "2026-12-11": 140,
+      "2026-12-11": 120,
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
@@ -497,7 +497,7 @@
       "2026-12-16": 329,
       "2026-12-17": 331,
       "2026-12-18": 314,
-      "2026-12-19": 60
+      "2026-12-19": 61
     }
   },
   {
@@ -864,7 +864,7 @@
     "uptime": "99.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.01%",
+    "uptimeMonth": "98.04%",
     "uptimeYear": "98.94%",
     "time": 1262,
     "timeDay": 700,
@@ -927,17 +927,17 @@
     "slug": "only-encodes",
     "status": "up",
     "uptime": "99.75%",
-    "uptimeDay": "97.97%",
-    "uptimeWeek": "98.74%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.32%",
+    "uptimeDay": "98.39%",
+    "uptimeWeek": "98.80%",
+    "uptimeMonth": "99.66%",
+    "uptimeYear": "99.31%",
     "time": 2030,
     "timeDay": 1381,
     "timeWeek": 954,
     "timeMonth": 1294,
     "timeYear": 2171,
     "dailyMinutesDown": {
-      "2026-03-23": 52,
+      "2026-03-23": 86,
       "2026-03-24": 260,
       "2026-03-25": 278,
       "2026-03-26": 166,
@@ -981,7 +981,7 @@
       "2026-12-14": 16,
       "2026-12-15": 27,
       "2026-12-18": 24,
-      "2026-12-19": 29
+      "2026-12-19": 23
     }
   },
   {
