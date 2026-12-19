@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "79.09%",
-    "uptimeWeek": "72.17%",
-    "uptimeMonth": "93.59%",
+    "uptimeDay": "79.89%",
+    "uptimeWeek": "72.28%",
+    "uptimeMonth": "93.62%",
     "uptimeYear": "99.47%",
     "time": 1041,
-    "timeDay": 1043,
-    "timeWeek": 1027,
+    "timeDay": 1044,
+    "timeWeek": 1028,
     "timeMonth": 1032,
     "timeYear": 1044,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-16": 370,
       "2026-12-17": 431,
       "2026-12-18": 338,
-      "2026-12-19": 202
+      "2026-12-19": 191
     }
   },
   {
@@ -476,15 +476,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "73.30%",
-    "uptimeWeek": "73.88%",
-    "uptimeMonth": "93.50%",
+    "uptimeDay": "74.02%",
+    "uptimeWeek": "74.01%",
+    "uptimeMonth": "93.53%",
     "uptimeYear": "99.46%",
     "time": 1054,
-    "timeDay": 1050,
-    "timeWeek": 1064,
+    "timeDay": 1063,
+    "timeWeek": 1066,
     "timeMonth": 1047,
     "timeYear": 1054,
     "dailyMinutesDown": {
@@ -495,7 +495,7 @@
       "2026-12-16": 329,
       "2026-12-17": 331,
       "2026-12-18": 314,
-      "2026-12-19": 297
+      "2026-12-19": 287
     }
   },
   {
@@ -863,7 +863,7 @@
     "uptime": "99.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.40%",
+    "uptimeMonth": "99.43%",
     "uptimeYear": "98.94%",
     "time": 1262,
     "timeDay": 933,
@@ -997,7 +997,7 @@
     "time": 1018,
     "timeDay": 626,
     "timeWeek": 893,
-    "timeMonth": 939,
+    "timeMonth": 938,
     "timeYear": 1058,
     "dailyMinutesDown": {
       "2026-07-16": 166,
@@ -1211,7 +1211,7 @@
     "uptime": "98.18%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "98.82%",
-    "uptimeMonth": "97.21%",
+    "uptimeMonth": "97.25%",
     "uptimeYear": "96.43%",
     "time": 1640,
     "timeDay": 711,
