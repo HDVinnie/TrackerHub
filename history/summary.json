@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "79.59%",
-    "uptimeWeek": "71.97%",
-    "uptimeMonth": "93.55%",
+    "uptimeDay": "80.54%",
+    "uptimeWeek": "72.02%",
+    "uptimeMonth": "93.56%",
     "uptimeYear": "99.46%",
     "time": 1040,
-    "timeDay": 1034,
-    "timeWeek": 1026,
+    "timeDay": 1039,
+    "timeWeek": 1027,
     "timeMonth": 1032,
     "timeYear": 1044,
     "dailyMinutesDown": {
@@ -23,7 +23,7 @@
       "2026-12-16": 370,
       "2026-12-17": 431,
       "2026-12-18": 338,
-      "2026-12-19": 119
+      "2026-12-19": 114
     }
   },
   {
@@ -477,19 +477,19 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "75.92%",
-    "uptimeWeek": "74.28%",
-    "uptimeMonth": "93.51%",
+    "uptimeDay": "75.82%",
+    "uptimeWeek": "74.26%",
+    "uptimeMonth": "93.55%",
     "uptimeYear": "99.46%",
     "time": 1059,
-    "timeDay": 1058,
-    "timeWeek": 1064,
+    "timeDay": 1074,
+    "timeWeek": 1066,
     "timeMonth": 1046,
     "timeYear": 1054,
     "dailyMinutesDown": {
-      "2026-12-11": 52,
+      "2026-12-11": 33,
       "2026-12-12": 414,
       "2026-12-13": 431,
       "2026-12-14": 507,
@@ -497,7 +497,7 @@
       "2026-12-16": 329,
       "2026-12-17": 331,
       "2026-12-18": 314,
-      "2026-12-19": 173
+      "2026-12-19": 175
     }
   },
   {
@@ -818,17 +818,17 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "98.38%",
-    "uptimeWeek": "94.10%",
-    "uptimeMonth": "94.91%",
-    "uptimeYear": "99.58%",
+    "uptimeDay": "98.75%",
+    "uptimeWeek": "94.15%",
+    "uptimeMonth": "94.87%",
+    "uptimeYear": "99.57%",
     "time": 953,
     "timeDay": 953,
     "timeWeek": 964,
     "timeMonth": 959,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-11-24": 65,
+      "2026-11-24": 84,
       "2026-11-25": 113,
       "2026-11-26": 54,
       "2026-11-27": 138,
@@ -852,8 +852,7 @@
       "2026-12-15": 94,
       "2026-12-16": 46,
       "2026-12-17": 117,
-      "2026-12-18": 85,
-      "2026-12-19": 5
+      "2026-12-18": 85
     }
   },
   {
@@ -861,16 +860,16 @@
     "url": "$NBL",
     "icon": "$NBL_ICON",
     "slug": "nebulance",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.61%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "98.64%",
     "uptimeYear": "98.94%",
     "time": 1262,
-    "timeDay": 700,
-    "timeWeek": 801,
-    "timeMonth": 789,
+    "timeDay": 993,
+    "timeWeek": 845,
+    "timeMonth": 799,
     "timeYear": 1186,
     "dailyMinutesDown": {
       "2025-12-22": 25,
@@ -918,7 +917,8 @@
       "2026-11-12": 162,
       "2026-11-18": 18,
       "2026-11-19": 824,
-      "2026-11-20": 176
+      "2026-11-20": 176,
+      "2026-12-19": 3
     }
   },
   {
