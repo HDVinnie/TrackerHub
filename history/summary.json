@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "80.51%",
-    "uptimeWeek": "71.96%",
-    "uptimeMonth": "93.55%",
+    "uptimeDay": "79.60%",
+    "uptimeWeek": "71.70%",
+    "uptimeMonth": "93.49%",
     "uptimeYear": "99.46%",
     "time": 1040,
-    "timeDay": 1039,
+    "timeDay": 1038,
     "timeWeek": 1027,
     "timeMonth": 1032,
     "timeYear": 1044,
@@ -23,7 +23,7 @@
       "2026-12-16": 370,
       "2026-12-17": 431,
       "2026-12-18": 338,
-      "2026-12-19": 120
+      "2026-12-19": 146
     }
   },
   {
@@ -479,14 +479,14 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "75.82%",
-    "uptimeWeek": "74.20%",
-    "uptimeMonth": "93.54%",
+    "uptimeDay": "74.80%",
+    "uptimeWeek": "73.94%",
+    "uptimeMonth": "93.48%",
     "uptimeYear": "99.46%",
     "time": 1059,
-    "timeDay": 1074,
-    "timeWeek": 1066,
-    "timeMonth": 1046,
+    "timeDay": 1064,
+    "timeWeek": 1065,
+    "timeMonth": 1047,
     "timeYear": 1054,
     "dailyMinutesDown": {
       "2026-12-11": 33,
@@ -497,7 +497,7 @@
       "2026-12-16": 329,
       "2026-12-17": 331,
       "2026-12-18": 314,
-      "2026-12-19": 181
+      "2026-12-19": 207
     }
   },
   {
@@ -816,14 +816,14 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "degraded",
-    "uptime": "99.91%",
-    "uptimeDay": "98.59%",
-    "uptimeWeek": "94.13%",
-    "uptimeMonth": "94.91%",
-    "uptimeYear": "99.58%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "96.92%",
+    "uptimeWeek": "93.89%",
+    "uptimeMonth": "94.86%",
+    "uptimeYear": "99.57%",
     "time": 953,
-    "timeDay": 956,
+    "timeDay": 957,
     "timeWeek": 965,
     "timeMonth": 959,
     "timeYear": 962,
@@ -853,7 +853,7 @@
       "2026-12-16": 46,
       "2026-12-17": 117,
       "2026-12-18": 85,
-      "2026-12-19": 2
+      "2026-12-19": 26
     }
   },
   {
@@ -863,9 +863,9 @@
     "slug": "nebulance",
     "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.58%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "98.65%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.72%",
     "uptimeYear": "98.94%",
     "time": 1262,
     "timeDay": 933,
@@ -918,8 +918,7 @@
       "2026-11-12": 162,
       "2026-11-18": 18,
       "2026-11-19": 824,
-      "2026-11-20": 176,
-      "2026-12-19": 6
+      "2026-11-20": 176
     }
   },
   {
@@ -1296,7 +1295,7 @@
     "time": 964,
     "timeDay": 1853,
     "timeWeek": 1228,
-    "timeMonth": 1437,
+    "timeMonth": 1444,
     "timeYear": 983,
     "dailyMinutesDown": {
       "2026-08-09": 36,
