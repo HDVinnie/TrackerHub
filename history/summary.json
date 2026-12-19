@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "80.54%",
-    "uptimeWeek": "72.02%",
-    "uptimeMonth": "93.56%",
+    "uptimeDay": "80.51%",
+    "uptimeWeek": "71.96%",
+    "uptimeMonth": "93.55%",
     "uptimeYear": "99.46%",
     "time": 1040,
     "timeDay": 1039,
@@ -23,7 +23,7 @@
       "2026-12-16": 370,
       "2026-12-17": 431,
       "2026-12-18": 338,
-      "2026-12-19": 114
+      "2026-12-19": 120
     }
   },
   {
@@ -480,8 +480,8 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "75.82%",
-    "uptimeWeek": "74.26%",
-    "uptimeMonth": "93.55%",
+    "uptimeWeek": "74.20%",
+    "uptimeMonth": "93.54%",
     "uptimeYear": "99.46%",
     "time": 1059,
     "timeDay": 1074,
@@ -497,7 +497,7 @@
       "2026-12-16": 329,
       "2026-12-17": 331,
       "2026-12-18": 314,
-      "2026-12-19": 175
+      "2026-12-19": 181
     }
   },
   {
@@ -816,19 +816,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
-    "uptime": "99.90%",
-    "uptimeDay": "98.75%",
-    "uptimeWeek": "94.15%",
-    "uptimeMonth": "94.87%",
-    "uptimeYear": "99.57%",
+    "status": "degraded",
+    "uptime": "99.91%",
+    "uptimeDay": "98.59%",
+    "uptimeWeek": "94.13%",
+    "uptimeMonth": "94.91%",
+    "uptimeYear": "99.58%",
     "time": 953,
-    "timeDay": 953,
-    "timeWeek": 964,
+    "timeDay": 956,
+    "timeWeek": 965,
     "timeMonth": 959,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-11-24": 84,
+      "2026-11-24": 65,
       "2026-11-25": 113,
       "2026-11-26": 54,
       "2026-11-27": 138,
@@ -852,7 +852,8 @@
       "2026-12-15": 94,
       "2026-12-16": 46,
       "2026-12-17": 117,
-      "2026-12-18": 85
+      "2026-12-18": 85,
+      "2026-12-19": 2
     }
   },
   {
@@ -860,17 +861,17 @@
     "url": "$NBL",
     "icon": "$NBL_ICON",
     "slug": "nebulance",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "98.64%",
+    "uptimeDay": "99.58%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "98.65%",
     "uptimeYear": "98.94%",
     "time": 1262,
-    "timeDay": 993,
-    "timeWeek": 845,
+    "timeDay": 933,
+    "timeWeek": 843,
     "timeMonth": 799,
-    "timeYear": 1186,
+    "timeYear": 1185,
     "dailyMinutesDown": {
       "2025-12-22": 25,
       "2026-01-06": 16,
@@ -918,7 +919,7 @@
       "2026-11-18": 18,
       "2026-11-19": 824,
       "2026-11-20": 176,
-      "2026-12-19": 3
+      "2026-12-19": 6
     }
   },
   {
