@@ -7,8 +7,8 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "68.44%",
-    "uptimeWeek": "73.04%",
-    "uptimeMonth": "93.80%",
+    "uptimeWeek": "72.96%",
+    "uptimeMonth": "93.78%",
     "uptimeYear": "99.48%",
     "time": 1037,
     "timeDay": 1015,
@@ -22,7 +22,7 @@
       "2026-12-17": 431,
       "2026-12-18": 338,
       "2026-12-19": 313,
-      "2026-12-20": 373
+      "2026-12-20": 381
     }
   },
   {
@@ -30,17 +30,17 @@
     "url": "$AR",
     "icon": "$AR_ICON",
     "slug": "alpha-ratio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.54%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "97.95%",
     "uptimeYear": "97.94%",
-    "time": 3748,
-    "timeDay": 457,
-    "timeWeek": 1719,
-    "timeMonth": 1930,
-    "timeYear": 3797,
+    "time": 3744,
+    "timeDay": 348,
+    "timeWeek": 1632,
+    "timeMonth": 1904,
+    "timeYear": 3793,
     "dailyMinutesDown": {
       "2026-01-02": 1376,
       "2026-01-01": 656,
@@ -125,7 +125,8 @@
       "2026-11-03": 304,
       "2026-11-23": 15,
       "2026-12-03": 605,
-      "2026-12-02": 277
+      "2026-12-02": 277,
+      "2026-12-20": 2
     }
   },
   {
@@ -479,8 +480,8 @@
     "status": "down",
     "uptime": "99.86%",
     "uptimeDay": "54.23%",
-    "uptimeWeek": "71.79%",
-    "uptimeMonth": "92.53%",
+    "uptimeWeek": "71.70%",
+    "uptimeMonth": "92.51%",
     "uptimeYear": "99.38%",
     "time": 1057,
     "timeDay": 1016,
@@ -496,7 +497,7 @@
       "2026-12-17": 331,
       "2026-12-18": 314,
       "2026-12-19": 469,
-      "2026-12-20": 578
+      "2026-12-20": 587
     }
   },
   {
@@ -818,8 +819,8 @@
     "status": "degraded",
     "uptime": "99.90%",
     "uptimeDay": "96.23%",
-    "uptimeWeek": "94.50%",
-    "uptimeMonth": "94.87%",
+    "uptimeWeek": "94.41%",
+    "uptimeMonth": "94.85%",
     "uptimeYear": "99.57%",
     "time": 953,
     "timeDay": 997,
@@ -852,7 +853,7 @@
       "2026-12-17": 117,
       "2026-12-18": 85,
       "2026-12-19": 64,
-      "2026-12-20": 22
+      "2026-12-20": 31
     }
   },
   {
