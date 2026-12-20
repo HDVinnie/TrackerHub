@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "67.46%",
-    "uptimeWeek": "72.95%",
-    "uptimeMonth": "93.78%",
+    "uptimeDay": "68.44%",
+    "uptimeWeek": "73.04%",
+    "uptimeMonth": "93.80%",
     "uptimeYear": "99.48%",
     "time": 1037,
-    "timeDay": 1016,
+    "timeDay": 1015,
     "timeWeek": 1029,
     "timeMonth": 1032,
     "timeYear": 1044,
@@ -22,7 +22,7 @@
       "2026-12-17": 431,
       "2026-12-18": 338,
       "2026-12-19": 313,
-      "2026-12-20": 381
+      "2026-12-20": 373
     }
   },
   {
@@ -330,7 +330,7 @@
     "uptimeMonth": "98.22%",
     "uptimeYear": "99.47%",
     "time": 1954,
-    "timeDay": 931,
+    "timeDay": 1058,
     "timeWeek": 1935,
     "timeMonth": 1926,
     "timeYear": 2253,
@@ -479,8 +479,8 @@
     "status": "down",
     "uptime": "99.86%",
     "uptimeDay": "54.23%",
-    "uptimeWeek": "71.86%",
-    "uptimeMonth": "92.54%",
+    "uptimeWeek": "71.79%",
+    "uptimeMonth": "92.53%",
     "uptimeYear": "99.38%",
     "time": 1057,
     "timeDay": 1016,
@@ -496,7 +496,7 @@
       "2026-12-17": 331,
       "2026-12-18": 314,
       "2026-12-19": 469,
-      "2026-12-20": 571
+      "2026-12-20": 578
     }
   },
   {
@@ -815,11 +815,11 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "95.98%",
-    "uptimeWeek": "94.52%",
-    "uptimeMonth": "94.83%",
+    "uptimeDay": "96.23%",
+    "uptimeWeek": "94.50%",
+    "uptimeMonth": "94.87%",
     "uptimeYear": "99.57%",
     "time": 953,
     "timeDay": 997,
@@ -827,7 +827,6 @@
     "timeMonth": 961,
     "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-11-24": 17,
       "2026-11-25": 113,
       "2026-11-26": 54,
       "2026-11-27": 138,
@@ -853,7 +852,7 @@
       "2026-12-17": 117,
       "2026-12-18": 85,
       "2026-12-19": 64,
-      "2026-12-20": 20
+      "2026-12-20": 22
     }
   },
   {
