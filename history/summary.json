@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "55.99%",
-    "uptimeWeek": "72.92%",
-    "uptimeMonth": "93.77%",
+    "uptimeDay": "55.68%",
+    "uptimeWeek": "72.87%",
+    "uptimeMonth": "93.76%",
     "uptimeYear": "99.48%",
     "time": 1038,
     "timeDay": 1026,
@@ -22,7 +22,7 @@
       "2026-12-18": 338,
       "2026-12-19": 313,
       "2026-12-20": 495,
-      "2026-12-21": 600
+      "2026-12-21": 604
     }
   },
   {
@@ -477,14 +477,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "68.13%",
-    "uptimeWeek": "70.74%",
-    "uptimeMonth": "92.26%",
+    "uptimeDay": "67.94%",
+    "uptimeWeek": "70.76%",
+    "uptimeMonth": "92.25%",
     "uptimeYear": "99.35%",
     "time": 1059,
-    "timeDay": 1049,
+    "timeDay": 1046,
     "timeWeek": 1056,
     "timeMonth": 1051,
     "timeYear": 1054,
@@ -496,7 +496,7 @@
       "2026-12-18": 314,
       "2026-12-19": 469,
       "2026-12-20": 757,
-      "2026-12-21": 421
+      "2026-12-21": 423
     }
   },
   {
@@ -504,17 +504,17 @@
     "url": "$EMP",
     "icon": "$EMP_ICON",
     "slug": "empornium",
-    "status": "down",
+    "status": "up",
     "uptime": "97.46%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.81%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.79%",
     "uptimeMonth": "99.83%",
     "uptimeYear": "89.04%",
     "time": 747,
-    "timeDay": 0,
-    "timeWeek": 858,
-    "timeMonth": 1083,
-    "timeYear": 811,
+    "timeDay": 235,
+    "timeWeek": 828,
+    "timeMonth": 1070,
+    "timeYear": 810,
     "dailyMinutesDown": {
       "2026-01-01": 97,
       "2025-12-31": 1440,
@@ -592,7 +592,7 @@
       "2026-11-27": 15,
       "2026-12-14": 38,
       "2026-12-15": 16,
-      "2026-12-21": 3
+      "2026-12-21": 5
     }
   },
   {
@@ -816,14 +816,14 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "91.66%",
-    "uptimeWeek": "94.42%",
+    "uptimeDay": "91.53%",
+    "uptimeWeek": "94.40%",
     "uptimeMonth": "94.78%",
     "uptimeYear": "99.56%",
     "time": 951,
-    "timeDay": 973,
+    "timeDay": 972,
     "timeWeek": 966,
     "timeMonth": 962,
     "timeYear": 963,
@@ -854,7 +854,7 @@
       "2026-12-18": 85,
       "2026-12-19": 64,
       "2026-12-20": 44,
-      "2026-12-21": 112
+      "2026-12-21": 114
     }
   },
   {
