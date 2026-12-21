@@ -6,12 +6,12 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "57.72%",
-    "uptimeWeek": "72.39%",
-    "uptimeMonth": "93.65%",
+    "uptimeDay": "57.69%",
+    "uptimeWeek": "72.33%",
+    "uptimeMonth": "93.63%",
     "uptimeYear": "99.47%",
     "time": 1040,
-    "timeDay": 1026,
+    "timeDay": 1028,
     "timeWeek": 1030,
     "timeMonth": 1032,
     "timeYear": 1044,
@@ -22,7 +22,7 @@
       "2026-12-18": 338,
       "2026-12-19": 313,
       "2026-12-20": 495,
-      "2026-12-21": 438
+      "2026-12-21": 444
     }
   },
   {
@@ -479,12 +479,12 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.86%",
-    "uptimeDay": "59.20%",
-    "uptimeWeek": "69.16%",
-    "uptimeMonth": "92.31%",
+    "uptimeDay": "58.76%",
+    "uptimeWeek": "69.10%",
+    "uptimeMonth": "92.30%",
     "uptimeYear": "99.36%",
     "time": 1054,
-    "timeDay": 1016,
+    "timeDay": 1013,
     "timeWeek": 1056,
     "timeMonth": 1050,
     "timeYear": 1054,
@@ -497,7 +497,7 @@
       "2026-12-18": 314,
       "2026-12-19": 469,
       "2026-12-20": 757,
-      "2026-12-21": 343
+      "2026-12-21": 349
     }
   },
   {
@@ -816,19 +816,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "92.85%",
-    "uptimeWeek": "94.76%",
-    "uptimeMonth": "94.74%",
+    "uptimeDay": "92.64%",
+    "uptimeWeek": "94.73%",
+    "uptimeMonth": "94.78%",
     "uptimeYear": "99.56%",
     "time": 956,
-    "timeDay": 971,
+    "timeDay": 973,
     "timeWeek": 966,
     "timeMonth": 962,
     "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-11-25": 67,
+      "2026-11-25": 49,
       "2026-11-26": 54,
       "2026-11-27": 138,
       "2026-11-28": 75,
@@ -854,7 +854,7 @@
       "2026-12-18": 85,
       "2026-12-19": 64,
       "2026-12-20": 44,
-      "2026-12-21": 79
+      "2026-12-21": 82
     }
   },
   {
@@ -1296,7 +1296,7 @@
     "time": 964,
     "timeDay": 596,
     "timeWeek": 1172,
-    "timeMonth": 1504,
+    "timeMonth": 1506,
     "timeYear": 982,
     "dailyMinutesDown": {
       "2026-08-09": 36,
