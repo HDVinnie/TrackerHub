@@ -4,16 +4,16 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "56.76%",
-    "uptimeWeek": "72.92%",
-    "uptimeMonth": "93.77%",
+    "uptimeDay": "56.39%",
+    "uptimeWeek": "72.87%",
+    "uptimeMonth": "93.76%",
     "uptimeYear": "99.48%",
     "time": 1041,
-    "timeDay": 1025,
-    "timeWeek": 1031,
-    "timeMonth": 1033,
+    "timeDay": 1023,
+    "timeWeek": 1030,
+    "timeMonth": 1032,
     "timeYear": 1044,
     "dailyMinutesDown": {
       "2026-12-15": 244,
@@ -22,7 +22,7 @@
       "2026-12-18": 338,
       "2026-12-19": 313,
       "2026-12-20": 495,
-      "2026-12-21": 539
+      "2026-12-21": 544
     }
   },
   {
@@ -480,7 +480,7 @@
     "status": "up",
     "uptime": "99.86%",
     "uptimeDay": "66.40%",
-    "uptimeWeek": "70.31%",
+    "uptimeWeek": "70.37%",
     "uptimeMonth": "92.24%",
     "uptimeYear": "99.35%",
     "time": 1054,
@@ -929,17 +929,17 @@
     "slug": "only-encodes",
     "status": "up",
     "uptime": "99.75%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.20%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.32%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.26%",
+    "uptimeMonth": "99.66%",
+    "uptimeYear": "99.31%",
     "time": 2031,
     "timeDay": 666,
     "timeWeek": 1044,
     "timeMonth": 1276,
     "timeYear": 2165,
     "dailyMinutesDown": {
-      "2026-03-23": 52,
+      "2026-03-23": 86,
       "2026-03-24": 260,
       "2026-03-25": 278,
       "2026-03-26": 166,
@@ -983,8 +983,7 @@
       "2026-12-14": 16,
       "2026-12-15": 27,
       "2026-12-18": 24,
-      "2026-12-19": 23,
-      "2026-12-21": 6
+      "2026-12-19": 23
     }
   },
   {
@@ -994,17 +993,17 @@
     "slug": "orpheus",
     "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.06%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "99.05%",
     "time": 1031,
     "timeDay": 1714,
     "timeWeek": 1243,
     "timeMonth": 1069,
     "timeYear": 1068,
     "dailyMinutesDown": {
-      "2026-07-16": 97,
+      "2026-07-16": 166,
       "2026-07-18": 68,
       "2026-07-19": 131,
       "2026-07-21": 287,
@@ -1066,8 +1065,7 @@
       "2026-10-29": 22,
       "2026-11-12": 15,
       "2026-11-30": 16,
-      "2026-12-14": 15,
-      "2026-12-21": 6
+      "2026-12-14": 15
     }
   },
   {
