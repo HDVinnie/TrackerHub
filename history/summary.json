@@ -6,7 +6,7 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "61.72%",
+    "uptimeDay": "62.13%",
     "uptimeWeek": "72.14%",
     "uptimeMonth": "93.59%",
     "uptimeYear": "99.47%",
@@ -480,7 +480,7 @@
     "slug": "desi-torrents",
     "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "48.86%",
+    "uptimeDay": "49.27%",
     "uptimeWeek": "70.16%",
     "uptimeMonth": "92.23%",
     "uptimeYear": "99.35%",
@@ -865,9 +865,9 @@
     "slug": "nebulance",
     "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "98.94%",
     "time": 1261,
     "timeDay": 760,
@@ -920,8 +920,7 @@
       "2026-11-12": 162,
       "2026-11-18": 18,
       "2026-11-19": 824,
-      "2026-11-20": 176,
-      "2026-12-21": 6
+      "2026-11-20": 176
     }
   },
   {
@@ -993,16 +992,16 @@
     "url": "$OPS",
     "icon": "$OPS_ICON",
     "slug": "orpheus",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "99.82%",
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "99.79%",
     "uptimeMonth": "99.92%",
     "uptimeYear": "99.06%",
     "time": 1022,
-    "timeDay": 1268,
-    "timeWeek": 1004,
-    "timeMonth": 976,
+    "timeDay": 1201,
+    "timeWeek": 992,
+    "timeMonth": 972,
     "timeYear": 1060,
     "dailyMinutesDown": {
       "2026-07-16": 97,
@@ -1068,7 +1067,7 @@
       "2026-11-12": 15,
       "2026-11-30": 16,
       "2026-12-14": 15,
-      "2026-12-21": 3
+      "2026-12-21": 6
     }
   },
   {
