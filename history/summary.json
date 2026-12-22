@@ -4,26 +4,26 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "58.16%",
-    "uptimeWeek": "72.83%",
-    "uptimeMonth": "93.75%",
+    "uptimeDay": "59.22%",
+    "uptimeWeek": "72.99%",
+    "uptimeMonth": "93.79%",
     "uptimeYear": "99.48%",
     "time": 1039,
     "timeDay": 1014,
-    "timeWeek": 1030,
+    "timeWeek": 1029,
     "timeMonth": 1033,
     "timeYear": 1044,
     "dailyMinutesDown": {
-      "2026-12-15": 29,
       "2026-12-16": 370,
+      "2026-12-15": 11,
       "2026-12-17": 431,
       "2026-12-18": 338,
       "2026-12-19": 313,
       "2026-12-20": 495,
       "2026-12-21": 624,
-      "2026-12-22": 140
+      "2026-12-22": 141
     }
   },
   {
@@ -478,19 +478,19 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.86%",
-    "uptimeDay": "70.21%",
-    "uptimeWeek": "71.17%",
-    "uptimeMonth": "92.22%",
-    "uptimeYear": "99.35%",
+    "uptimeDay": "71.12%",
+    "uptimeWeek": "71.22%",
+    "uptimeMonth": "92.30%",
+    "uptimeYear": "99.36%",
     "time": 1054,
-    "timeDay": 1061,
-    "timeWeek": 1056,
+    "timeDay": 1054,
+    "timeWeek": 1055,
     "timeMonth": 1051,
     "timeYear": 1053,
     "dailyMinutesDown": {
-      "2026-12-14": 386,
+      "2026-12-14": 350,
       "2026-12-15": 285,
       "2026-12-16": 329,
       "2026-12-17": 331,
@@ -498,7 +498,7 @@
       "2026-12-19": 469,
       "2026-12-20": 757,
       "2026-12-21": 423,
-      "2026-12-22": 104
+      "2026-12-22": 106
     }
   },
   {
@@ -817,11 +817,11 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "91.34%",
-    "uptimeWeek": "94.22%",
-    "uptimeMonth": "94.79%",
+    "uptimeDay": "93.16%",
+    "uptimeWeek": "94.32%",
+    "uptimeMonth": "94.81%",
     "uptimeYear": "99.57%",
     "time": 953,
     "timeDay": 972,
@@ -855,7 +855,7 @@
       "2026-12-19": 64,
       "2026-12-20": 44,
       "2026-12-21": 114,
-      "2026-12-22": 43
+      "2026-12-22": 33
     }
   },
   {
