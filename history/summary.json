@@ -6,12 +6,12 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "69.49%",
-    "uptimeWeek": "72.72%",
-    "uptimeMonth": "93.72%",
+    "uptimeDay": "70.29%",
+    "uptimeWeek": "72.83%",
+    "uptimeMonth": "93.75%",
     "uptimeYear": "99.48%",
     "time": 1039,
-    "timeDay": 1022,
+    "timeDay": 1021,
     "timeWeek": 1026,
     "timeMonth": 1032,
     "timeYear": 1044,
@@ -22,7 +22,7 @@
       "2026-12-20": 495,
       "2026-12-21": 624,
       "2026-12-22": 489,
-      "2026-12-23": 261
+      "2026-12-23": 250
     }
   },
   {
@@ -476,14 +476,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.86%",
-    "uptimeDay": "70.31%",
-    "uptimeWeek": "69.98%",
-    "uptimeMonth": "92.34%",
+    "uptimeDay": "71.00%",
+    "uptimeWeek": "70.07%",
+    "uptimeMonth": "92.36%",
     "uptimeYear": "99.36%",
     "time": 1054,
-    "timeDay": 1059,
+    "timeDay": 1062,
     "timeWeek": 1055,
     "timeMonth": 1052,
     "timeYear": 1053,
@@ -496,7 +496,7 @@
       "2026-12-20": 757,
       "2026-12-21": 423,
       "2026-12-22": 361,
-      "2026-12-23": 298
+      "2026-12-23": 288
     }
   },
   {
@@ -815,19 +815,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "90.90%",
-    "uptimeWeek": "93.97%",
-    "uptimeMonth": "94.73%",
+    "uptimeDay": "90.68%",
+    "uptimeWeek": "93.94%",
+    "uptimeMonth": "94.78%",
     "uptimeYear": "99.56%",
     "time": 951,
-    "timeDay": 952,
+    "timeDay": 956,
     "timeWeek": 963,
     "timeMonth": 961,
     "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-11-27": 45,
+      "2026-11-27": 21,
       "2026-11-28": 75,
       "2026-11-29": 53,
       "2026-11-30": 63,
@@ -853,7 +853,7 @@
       "2026-12-20": 44,
       "2026-12-21": 114,
       "2026-12-22": 89,
-      "2026-12-23": 92
+      "2026-12-23": 95
     }
   },
   {
