@@ -4,12 +4,12 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "65.58%",
-    "uptimeWeek": "72.64%",
-    "uptimeMonth": "93.71%",
-    "uptimeYear": "99.48%",
+    "uptimeDay": "65.62%",
+    "uptimeWeek": "72.57%",
+    "uptimeMonth": "93.69%",
+    "uptimeYear": "99.47%",
     "time": 1039,
     "timeDay": 1017,
     "timeWeek": 1024,
@@ -22,7 +22,7 @@
       "2026-12-20": 495,
       "2026-12-21": 624,
       "2026-12-22": 489,
-      "2026-12-23": 404
+      "2026-12-23": 412
     }
   },
   {
@@ -479,8 +479,8 @@
     "status": "degraded",
     "uptime": "99.86%",
     "uptimeDay": "68.33%",
-    "uptimeWeek": "69.61%",
-    "uptimeMonth": "92.37%",
+    "uptimeWeek": "69.53%",
+    "uptimeMonth": "92.35%",
     "uptimeYear": "99.36%",
     "time": 1054,
     "timeDay": 1021,
@@ -495,7 +495,7 @@
       "2026-12-20": 757,
       "2026-12-21": 423,
       "2026-12-22": 361,
-      "2026-12-23": 382
+      "2026-12-23": 390
     }
   },
   {
@@ -860,17 +860,17 @@
     "url": "$NBL",
     "icon": "$NBL_ICON",
     "slug": "nebulance",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "98.94%",
     "time": 1263,
-    "timeDay": 979,
-    "timeWeek": 854,
+    "timeDay": 909,
+    "timeWeek": 849,
     "timeMonth": 775,
-    "timeYear": 1183,
+    "timeYear": 1182,
     "dailyMinutesDown": {
       "2026-01-06": 16,
       "2026-03-18": 40,
@@ -917,7 +917,7 @@
       "2026-11-18": 18,
       "2026-11-19": 824,
       "2026-11-20": 176,
-      "2026-12-23": 4
+      "2026-12-23": 8
     }
   },
   {
@@ -934,7 +934,7 @@
     "time": 2031,
     "timeDay": 528,
     "timeWeek": 793,
-    "timeMonth": 1287,
+    "timeMonth": 1289,
     "timeYear": 2153,
     "dailyMinutesDown": {
       "2026-03-23": 86,
@@ -996,7 +996,7 @@
     "uptimeMonth": "99.89%",
     "uptimeYear": "99.06%",
     "time": 1037,
-    "timeDay": 1010,
+    "timeDay": 1021,
     "timeWeek": 1237,
     "timeMonth": 1091,
     "timeYear": 1070,
@@ -1213,7 +1213,7 @@
     "status": "up",
     "uptime": "98.18%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.41%",
+    "uptimeWeek": "99.48%",
     "uptimeMonth": "97.62%",
     "uptimeYear": "96.43%",
     "time": 1584,
