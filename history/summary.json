@@ -7,8 +7,8 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "67.22%",
-    "uptimeWeek": "73.00%",
-    "uptimeMonth": "93.79%",
+    "uptimeWeek": "72.82%",
+    "uptimeMonth": "93.75%",
     "uptimeYear": "99.48%",
     "time": 1038,
     "timeDay": 1012,
@@ -22,7 +22,7 @@
       "2026-12-20": 495,
       "2026-12-21": 624,
       "2026-12-22": 489,
-      "2026-12-23": 93
+      "2026-12-23": 111
     }
   },
   {
@@ -479,13 +479,13 @@
     "status": "degraded",
     "uptime": "99.86%",
     "uptimeDay": "71.20%",
-    "uptimeWeek": "69.54%",
-    "uptimeMonth": "92.34%",
+    "uptimeWeek": "69.50%",
+    "uptimeMonth": "92.30%",
     "uptimeYear": "99.36%",
     "time": 1055,
     "timeDay": 1074,
     "timeWeek": 1059,
-    "timeMonth": 1052,
+    "timeMonth": 1053,
     "timeYear": 1054,
     "dailyMinutesDown": {
       "2026-12-15": 234,
@@ -496,7 +496,7 @@
       "2026-12-20": 757,
       "2026-12-21": 423,
       "2026-12-22": 361,
-      "2026-12-23": 130
+      "2026-12-23": 147
     }
   },
   {
@@ -815,14 +815,14 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "92.76%",
-    "uptimeWeek": "94.00%",
-    "uptimeMonth": "94.75%",
+    "uptimeDay": "91.74%",
+    "uptimeWeek": "93.86%",
+    "uptimeMonth": "94.72%",
     "uptimeYear": "99.56%",
     "time": 956,
-    "timeDay": 957,
+    "timeDay": 955,
     "timeWeek": 965,
     "timeMonth": 962,
     "timeYear": 963,
@@ -853,7 +853,7 @@
       "2026-12-20": 44,
       "2026-12-21": 114,
       "2026-12-22": 89,
-      "2026-12-23": 44
+      "2026-12-23": 59
     }
   },
   {
@@ -991,12 +991,12 @@
     "slug": "orpheus",
     "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "98.99%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "99.82%",
     "uptimeMonth": "99.89%",
     "uptimeYear": "99.06%",
     "time": 1035,
-    "timeDay": 979,
+    "timeDay": 982,
     "timeWeek": 1273,
     "timeMonth": 1096,
     "timeYear": 1070,
