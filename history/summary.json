@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "78.04%",
-    "uptimeWeek": "72.19%",
-    "uptimeMonth": "93.60%",
+    "uptimeDay": "77.61%",
+    "uptimeWeek": "72.13%",
+    "uptimeMonth": "93.59%",
     "uptimeYear": "99.47%",
-    "time": 1039,
-    "timeDay": 1036,
+    "time": 1040,
+    "timeDay": 1034,
     "timeWeek": 1025,
     "timeMonth": 1033,
     "timeYear": 1044,
@@ -22,7 +22,7 @@
       "2026-12-21": 624,
       "2026-12-22": 489,
       "2026-12-23": 431,
-      "2026-12-24": 287
+      "2026-12-24": 293
     }
   },
   {
@@ -476,16 +476,16 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "83.83%",
-    "uptimeWeek": "70.60%",
-    "uptimeMonth": "92.44%",
+    "uptimeDay": "83.50%",
+    "uptimeWeek": "70.55%",
+    "uptimeMonth": "92.43%",
     "uptimeYear": "99.37%",
     "time": 1053,
-    "timeDay": 1008,
-    "timeWeek": 1045,
-    "timeMonth": 1049,
+    "timeDay": 1004,
+    "timeWeek": 1044,
+    "timeMonth": 1048,
     "timeYear": 1053,
     "dailyMinutesDown": {
       "2026-12-17": 331,
@@ -496,7 +496,7 @@
       "2026-12-21": 423,
       "2026-12-22": 361,
       "2026-12-23": 422,
-      "2026-12-24": 208
+      "2026-12-24": 213
     }
   },
   {
@@ -817,9 +817,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "95.83%",
-    "uptimeWeek": "94.36%",
-    "uptimeMonth": "94.77%",
+    "uptimeDay": "96.24%",
+    "uptimeWeek": "94.42%",
+    "uptimeMonth": "94.72%",
     "uptimeYear": "99.56%",
     "time": 955,
     "timeDay": 949,
@@ -827,7 +827,7 @@
     "timeMonth": 961,
     "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-11-28": 28,
+      "2026-11-28": 53,
       "2026-11-29": 53,
       "2026-11-30": 63,
       "2026-12-01": 188,
@@ -853,7 +853,7 @@
       "2026-12-21": 114,
       "2026-12-22": 89,
       "2026-12-23": 109,
-      "2026-12-24": 61
+      "2026-12-24": 55
     }
   },
   {
@@ -1079,7 +1079,7 @@
     "uptimeMonth": "99.63%",
     "uptimeYear": "99.62%",
     "time": 955,
-    "timeDay": 763,
+    "timeDay": 799,
     "timeWeek": 1667,
     "timeMonth": 1264,
     "timeYear": 1013,
