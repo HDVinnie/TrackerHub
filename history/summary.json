@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "71.83%",
-    "uptimeWeek": "72.48%",
-    "uptimeMonth": "93.67%",
+    "uptimeDay": "71.40%",
+    "uptimeWeek": "72.42%",
+    "uptimeMonth": "93.65%",
     "uptimeYear": "99.47%",
     "time": 1040,
     "timeDay": 1022,
@@ -23,7 +23,7 @@
       "2026-12-21": 624,
       "2026-12-22": 489,
       "2026-12-23": 431,
-      "2026-12-24": 25
+      "2026-12-24": 31
     }
   },
   {
@@ -479,9 +479,9 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.86%",
-    "uptimeDay": "74.09%",
-    "uptimeWeek": "69.71%",
-    "uptimeMonth": "92.42%",
+    "uptimeDay": "73.65%",
+    "uptimeWeek": "69.65%",
+    "uptimeMonth": "92.41%",
     "uptimeYear": "99.37%",
     "time": 1053,
     "timeDay": 1010,
@@ -497,7 +497,7 @@
       "2026-12-21": 423,
       "2026-12-22": 361,
       "2026-12-23": 422,
-      "2026-12-24": 19
+      "2026-12-24": 25
     }
   },
   {
@@ -816,19 +816,19 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "92.94%",
-    "uptimeWeek": "93.91%",
-    "uptimeMonth": "94.76%",
-    "uptimeYear": "99.56%",
+    "uptimeDay": "92.73%",
+    "uptimeWeek": "93.88%",
+    "uptimeMonth": "94.79%",
+    "uptimeYear": "99.57%",
     "time": 952,
-    "timeDay": 945,
-    "timeWeek": 963,
+    "timeDay": 951,
+    "timeWeek": 964,
     "timeMonth": 961,
     "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-11-28": 75,
+      "2026-11-28": 59,
       "2026-11-29": 53,
       "2026-11-30": 63,
       "2026-12-01": 188,
@@ -854,7 +854,7 @@
       "2026-12-21": 114,
       "2026-12-22": 89,
       "2026-12-23": 109,
-      "2026-12-24": 17
+      "2026-12-24": 20
     }
   },
   {
@@ -1213,7 +1213,7 @@
     "status": "up",
     "uptime": "98.18%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.67%",
+    "uptimeWeek": "99.73%",
     "uptimeMonth": "97.62%",
     "uptimeYear": "96.43%",
     "time": 1583,
