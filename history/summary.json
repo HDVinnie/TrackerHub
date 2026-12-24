@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "79.09%",
-    "uptimeWeek": "72.25%",
-    "uptimeMonth": "93.62%",
+    "uptimeDay": "79.12%",
+    "uptimeWeek": "72.14%",
+    "uptimeMonth": "93.59%",
     "uptimeYear": "99.47%",
     "time": 1040,
-    "timeDay": 1036,
+    "timeDay": 1035,
     "timeWeek": 1024,
     "timeMonth": 1033,
     "timeYear": 1044,
@@ -22,7 +22,7 @@
       "2026-12-21": 624,
       "2026-12-22": 489,
       "2026-12-23": 431,
-      "2026-12-24": 281
+      "2026-12-24": 292
     }
   },
   {
@@ -476,15 +476,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "84.27%",
-    "uptimeWeek": "70.66%",
-    "uptimeMonth": "92.46%",
+    "uptimeDay": "83.54%",
+    "uptimeWeek": "70.56%",
+    "uptimeMonth": "92.43%",
     "uptimeYear": "99.37%",
     "time": 1054,
-    "timeDay": 1022,
-    "timeWeek": 1045,
+    "timeDay": 1015,
+    "timeWeek": 1044,
     "timeMonth": 1049,
     "timeYear": 1053,
     "dailyMinutesDown": {
@@ -496,7 +496,7 @@
       "2026-12-21": 423,
       "2026-12-22": 361,
       "2026-12-23": 422,
-      "2026-12-24": 202
+      "2026-12-24": 212
     }
   },
   {
@@ -822,7 +822,7 @@
     "uptimeMonth": "94.72%",
     "uptimeYear": "99.56%",
     "time": 955,
-    "timeDay": 948,
+    "timeDay": 946,
     "timeWeek": 964,
     "timeMonth": 961,
     "timeYear": 963,
@@ -1382,7 +1382,7 @@
     "time": 1052,
     "timeDay": 1045,
     "timeWeek": 1852,
-    "timeMonth": 2637,
+    "timeMonth": 2639,
     "timeYear": 1193,
     "dailyMinutesDown": {
       "2026-01-16": 51,
