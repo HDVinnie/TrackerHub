@@ -6,13 +6,13 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "70.14%",
-    "uptimeWeek": "72.07%",
-    "uptimeMonth": "93.57%",
+    "uptimeDay": "69.39%",
+    "uptimeWeek": "71.96%",
+    "uptimeMonth": "93.55%",
     "uptimeYear": "99.46%",
     "time": 1039,
-    "timeDay": 1040,
-    "timeWeek": 1028,
+    "timeDay": 1041,
+    "timeWeek": 1027,
     "timeMonth": 1034,
     "timeYear": 1044,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-22": 489,
       "2026-12-23": 431,
       "2026-12-24": 309,
-      "2026-12-25": 399
+      "2026-12-25": 410
     }
   },
   {
@@ -477,9 +477,9 @@
     "slug": "desi-torrents",
     "status": "degraded",
     "uptime": "99.86%",
-    "uptimeDay": "78.08%",
-    "uptimeWeek": "70.21%",
-    "uptimeMonth": "92.61%",
+    "uptimeDay": "77.32%",
+    "uptimeWeek": "70.10%",
+    "uptimeMonth": "92.59%",
     "uptimeYear": "99.38%",
     "time": 1054,
     "timeDay": 1059,
@@ -494,7 +494,7 @@
       "2026-12-22": 361,
       "2026-12-23": 422,
       "2026-12-24": 218,
-      "2026-12-25": 299
+      "2026-12-25": 310
     }
   },
   {
@@ -502,13 +502,13 @@
     "url": "$EMP",
     "icon": "$EMP_ICON",
     "slug": "empornium",
-    "status": "up",
+    "status": "down",
     "uptime": "97.46%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "89.04%",
-    "time": 748,
+    "time": 749,
     "timeDay": 263,
     "timeWeek": 253,
     "timeMonth": 1080,
@@ -589,7 +589,8 @@
       "2026-11-14": 3,
       "2026-11-27": 15,
       "2026-12-14": 38,
-      "2026-12-15": 16
+      "2026-12-15": 16,
+      "2026-12-25": 2
     }
   },
   {
@@ -819,7 +820,7 @@
     "uptimeMonth": "94.76%",
     "uptimeYear": "99.56%",
     "time": 953,
-    "timeDay": 949,
+    "timeDay": 947,
     "timeWeek": 969,
     "timeMonth": 960,
     "timeYear": 963,
