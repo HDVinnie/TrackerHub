@@ -6,23 +6,23 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "67.73%",
-    "uptimeWeek": "71.74%",
-    "uptimeMonth": "93.50%",
+    "uptimeDay": "68.21%",
+    "uptimeWeek": "71.62%",
+    "uptimeMonth": "93.47%",
     "uptimeYear": "99.46%",
     "time": 1040,
     "timeDay": 1038,
-    "timeWeek": 1026,
+    "timeWeek": 1027,
     "timeMonth": 1033,
     "timeYear": 1044,
     "dailyMinutesDown": {
-      "2026-12-19": 50,
+      "2026-12-19": 69,
       "2026-12-20": 495,
       "2026-12-21": 624,
       "2026-12-22": 489,
       "2026-12-23": 431,
       "2026-12-24": 309,
-      "2026-12-25": 452
+      "2026-12-25": 445
     }
   },
   {
@@ -482,7 +482,7 @@
     "uptimeMonth": "92.60%",
     "uptimeYear": "99.38%",
     "time": 1054,
-    "timeDay": 1049,
+    "timeDay": 1050,
     "timeWeek": 1042,
     "timeMonth": 1048,
     "timeYear": 1053,
@@ -767,7 +767,7 @@
     "timeDay": 181,
     "timeWeek": 240,
     "timeMonth": 1574,
-    "timeYear": 1361,
+    "timeYear": 1360,
     "dailyMinutesDown": {
       "2026-02-27": 69,
       "2026-02-28": 43,
@@ -819,7 +819,7 @@
     "uptimeMonth": "94.76%",
     "uptimeYear": "99.56%",
     "time": 953,
-    "timeDay": 948,
+    "timeDay": 947,
     "timeWeek": 968,
     "timeMonth": 960,
     "timeYear": 963,
@@ -1370,17 +1370,17 @@
     "url": "$TL",
     "icon": "$TL_ICON",
     "slug": "torrent-leech",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.29%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.65%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.62%",
     "uptimeMonth": "98.12%",
     "uptimeYear": "99.78%",
-    "time": 1099,
-    "timeDay": 6992,
-    "timeWeek": 2731,
-    "timeMonth": 2866,
-    "timeYear": 1249,
+    "time": 1102,
+    "timeDay": 6243,
+    "timeWeek": 2723,
+    "timeMonth": 2862,
+    "timeYear": 1251,
     "dailyMinutesDown": {
       "2026-01-16": 51,
       "2026-01-18": 36,
@@ -1398,7 +1398,8 @@
       "2026-12-03": 262,
       "2026-12-04": 68,
       "2026-12-19": 18,
-      "2026-12-21": 17
+      "2026-12-21": 17,
+      "2026-12-25": 3
     }
   }
 ]
