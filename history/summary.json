@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "75.36%",
-    "uptimeWeek": "71.63%",
-    "uptimeMonth": "93.47%",
-    "uptimeYear": "99.46%",
+    "uptimeDay": "74.95%",
+    "uptimeWeek": "71.57%",
+    "uptimeMonth": "93.46%",
+    "uptimeYear": "99.45%",
     "time": 1039,
-    "timeDay": 1009,
+    "timeDay": 1004,
     "timeWeek": 1022,
     "timeMonth": 1032,
     "timeYear": 1043,
@@ -22,7 +22,7 @@
       "2026-12-23": 431,
       "2026-12-24": 309,
       "2026-12-25": 459,
-      "2026-12-26": 271
+      "2026-12-26": 277
     }
   },
   {
@@ -475,11 +475,11 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.87%",
-    "uptimeDay": "86.91%",
-    "uptimeWeek": "73.03%",
-    "uptimeMonth": "92.78%",
+    "uptimeDay": "87.54%",
+    "uptimeWeek": "73.12%",
+    "uptimeMonth": "92.80%",
     "uptimeYear": "99.40%",
     "time": 1054,
     "timeDay": 1086,
@@ -495,7 +495,7 @@
       "2026-12-23": 422,
       "2026-12-24": 218,
       "2026-12-25": 336,
-      "2026-12-26": 149
+      "2026-12-26": 140
     }
   },
   {
@@ -815,16 +815,17 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "97.62%",
-    "uptimeWeek": "94.83%",
-    "uptimeMonth": "94.76%",
+    "uptimeDay": "98.32%",
+    "uptimeWeek": "94.93%",
+    "uptimeMonth": "94.74%",
     "uptimeYear": "99.56%",
     "time": 954,
-    "timeDay": 935,
+    "timeDay": 932,
     "timeWeek": 961,
     "timeMonth": 959,
     "timeYear": 963,
     "dailyMinutesDown": {
+      "2026-11-29": 20,
       "2026-11-30": 63,
       "2026-12-01": 188,
       "2026-12-02": 337,
@@ -851,7 +852,7 @@
       "2026-12-23": 109,
       "2026-12-24": 55,
       "2026-12-25": 54,
-      "2026-12-26": 34
+      "2026-12-26": 24
     }
   },
   {
@@ -1378,7 +1379,7 @@
     "uptimeYear": "99.78%",
     "time": 1102,
     "timeDay": 1013,
-    "timeWeek": 2356,
+    "timeWeek": 2424,
     "timeMonth": 2873,
     "timeYear": 1250,
     "dailyMinutesDown": {
