@@ -1373,17 +1373,17 @@
     "url": "$TL",
     "icon": "$TL_ICON",
     "slug": "torrent-leech",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.29%",
-    "uptimeDay": "99.77%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "98.12%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "98.11%",
     "uptimeYear": "99.78%",
-    "time": 1109,
-    "timeDay": 2945,
-    "timeWeek": 2740,
-    "timeMonth": 2897,
-    "timeYear": 1258,
+    "time": 1110,
+    "timeDay": 2175,
+    "timeWeek": 2662,
+    "timeMonth": 2877,
+    "timeYear": 1256,
     "dailyMinutesDown": {
       "2026-01-16": 51,
       "2026-01-18": 36,
@@ -1402,7 +1402,7 @@
       "2026-12-04": 68,
       "2026-12-19": 18,
       "2026-12-21": 17,
-      "2026-12-27": 3
+      "2026-12-27": 5
     }
   }
 ]
