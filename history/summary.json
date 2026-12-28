@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "74.95%",
-    "uptimeWeek": "72.85%",
-    "uptimeMonth": "93.75%",
+    "uptimeDay": "74.04%",
+    "uptimeWeek": "72.72%",
+    "uptimeMonth": "93.72%",
     "uptimeYear": "99.48%",
     "time": 1037,
     "timeDay": 996,
@@ -23,7 +23,7 @@
       "2026-12-25": 459,
       "2026-12-26": 311,
       "2026-12-27": 389,
-      "2026-12-28": 190
+      "2026-12-28": 203
     }
   },
   {
@@ -475,14 +475,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.89%",
-    "uptimeDay": "79.93%",
-    "uptimeWeek": "79.07%",
-    "uptimeMonth": "93.94%",
+    "uptimeDay": "80.68%",
+    "uptimeWeek": "79.17%",
+    "uptimeMonth": "93.97%",
     "uptimeYear": "99.50%",
-    "time": 1051,
-    "timeDay": 1017,
+    "time": 1058,
+    "timeDay": 1020,
     "timeWeek": 1043,
     "timeMonth": 1050,
     "timeYear": 1053,
@@ -495,7 +495,7 @@
       "2026-12-25": 336,
       "2026-12-26": 139,
       "2026-12-27": 312,
-      "2026-12-28": 164
+      "2026-12-28": 153
     }
   },
   {
@@ -815,17 +815,17 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "93.19%",
-    "uptimeWeek": "95.22%",
-    "uptimeMonth": "94.77%",
+    "uptimeDay": "94.06%",
+    "uptimeWeek": "95.34%",
+    "uptimeMonth": "94.74%",
     "uptimeYear": "99.56%",
     "time": 954,
-    "timeDay": 935,
+    "timeDay": 933,
     "timeWeek": 949,
     "timeMonth": 957,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-12-01": 146,
+      "2026-12-01": 170,
       "2026-12-02": 337,
       "2026-12-03": 59,
       "2026-12-04": 20,
@@ -852,7 +852,7 @@
       "2026-12-25": 54,
       "2026-12-26": 24,
       "2026-12-27": 16,
-      "2026-12-28": 99
+      "2026-12-28": 86
     }
   },
   {
@@ -1372,10 +1372,10 @@
     "icon": "$TL_ICON",
     "slug": "torrent-leech",
     "status": "up",
-    "uptime": "98.30%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.78%",
-    "uptimeMonth": "98.07%",
+    "uptime": "98.29%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "98.09%",
     "uptimeYear": "99.77%",
     "time": 1118,
     "timeDay": 1346,
@@ -1400,8 +1400,7 @@
       "2026-12-04": 68,
       "2026-12-19": 18,
       "2026-12-21": 17,
-      "2026-12-27": 16,
-      "2026-12-28": 5
+      "2026-12-27": 16
     }
   }
 ]
