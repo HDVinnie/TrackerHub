@@ -4,26 +4,26 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
-    "uptime": "99.88%",
-    "uptimeDay": "78.64%",
-    "uptimeWeek": "73.11%",
-    "uptimeMonth": "93.77%",
+    "status": "degraded",
+    "uptime": "99.89%",
+    "uptimeDay": "78.58%",
+    "uptimeWeek": "73.20%",
+    "uptimeMonth": "93.81%",
     "uptimeYear": "99.48%",
     "time": 1037,
-    "timeDay": 1006,
+    "timeDay": 1007,
     "timeWeek": 1016,
     "timeMonth": 1030,
     "timeYear": 1043,
     "dailyMinutesDown": {
-      "2026-12-22": 177,
+      "2026-12-22": 160,
       "2026-12-23": 431,
       "2026-12-24": 309,
       "2026-12-25": 459,
       "2026-12-26": 311,
       "2026-12-27": 389,
       "2026-12-28": 422,
-      "2026-12-29": 225
+      "2026-12-29": 226
     }
   },
   {
@@ -473,14 +473,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "82.13%",
-    "uptimeWeek": "79.71%",
-    "uptimeMonth": "94.40%",
+    "uptimeDay": "82.38%",
+    "uptimeWeek": "79.75%",
+    "uptimeMonth": "94.41%",
     "uptimeYear": "99.53%",
     "time": 1057,
-    "timeDay": 1001,
+    "timeDay": 998,
     "timeWeek": 1034,
     "timeMonth": 1048,
     "timeYear": 1052,
@@ -493,7 +493,7 @@
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
-      "2026-12-29": 214
+      "2026-12-29": 210
     }
   },
   {
@@ -816,7 +816,7 @@
     "uptimeMonth": "94.83%",
     "uptimeYear": "99.57%",
     "time": 951,
-    "timeDay": 933,
+    "timeDay": 935,
     "timeWeek": 944,
     "timeMonth": 956,
     "timeYear": 962,
@@ -1070,9 +1070,9 @@
     "slug": "private-hd",
     "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.64%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.65%",
     "uptimeYear": "99.63%",
     "time": 1002,
     "timeDay": 998,
@@ -1141,8 +1141,7 @@
       "2026-12-01": 47,
       "2026-12-02": 45,
       "2026-12-15": 17,
-      "2026-12-23": 15,
-      "2026-12-29": 6
+      "2026-12-23": 15
     }
   },
   {
