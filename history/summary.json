@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "75.52%",
-    "uptimeWeek": "72.82%",
-    "uptimeMonth": "93.75%",
+    "uptimeDay": "75.04%",
+    "uptimeWeek": "72.75%",
+    "uptimeMonth": "93.73%",
     "uptimeYear": "99.48%",
     "time": 1037,
     "timeDay": 1009,
@@ -23,7 +23,7 @@
       "2026-12-26": 311,
       "2026-12-27": 389,
       "2026-12-28": 422,
-      "2026-12-29": 304
+      "2026-12-29": 311
     }
   },
   {
@@ -473,14 +473,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "80.54%",
-    "uptimeWeek": "79.42%",
-    "uptimeMonth": "94.46%",
+    "uptimeDay": "80.21%",
+    "uptimeWeek": "79.37%",
+    "uptimeMonth": "94.45%",
     "uptimeYear": "99.54%",
-    "time": 1058,
-    "timeDay": 1013,
+    "time": 1057,
+    "timeDay": 1010,
     "timeWeek": 1034,
     "timeMonth": 1049,
     "timeYear": 1052,
@@ -493,7 +493,7 @@
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
-      "2026-12-29": 264
+      "2026-12-29": 268
     }
   },
   {
@@ -1068,17 +1068,17 @@
     "url": "$PHD",
     "icon": "$PHD_ICON",
     "slug": "private-hd",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.64%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "99.63%",
     "uptimeYear": "99.63%",
     "time": 1017,
-    "timeDay": 2591,
-    "timeWeek": 2330,
-    "timeMonth": 1620,
-    "timeYear": 1081,
+    "timeDay": 2369,
+    "timeWeek": 2299,
+    "timeMonth": 1612,
+    "timeYear": 1080,
     "dailyMinutesDown": {
       "2026-01-11": 76,
       "2026-01-15": 37,
@@ -1142,7 +1142,7 @@
       "2026-12-02": 45,
       "2026-12-15": 17,
       "2026-12-23": 15,
-      "2026-12-29": 4
+      "2026-12-29": 7
     }
   },
   {
