@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "76.33%",
-    "uptimeWeek": "72.93%",
-    "uptimeMonth": "93.77%",
+    "uptimeDay": "75.52%",
+    "uptimeWeek": "72.82%",
+    "uptimeMonth": "93.75%",
     "uptimeYear": "99.48%",
     "time": 1037,
     "timeDay": 1009,
@@ -23,7 +23,7 @@
       "2026-12-26": 311,
       "2026-12-27": 389,
       "2026-12-28": 422,
-      "2026-12-29": 292
+      "2026-12-29": 304
     }
   },
   {
@@ -473,14 +473,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "80.05%",
-    "uptimeWeek": "79.35%",
-    "uptimeMonth": "94.44%",
+    "uptimeDay": "80.54%",
+    "uptimeWeek": "79.42%",
+    "uptimeMonth": "94.46%",
     "uptimeYear": "99.54%",
-    "time": 1057,
-    "timeDay": 1009,
+    "time": 1058,
+    "timeDay": 1013,
     "timeWeek": 1034,
     "timeMonth": 1049,
     "timeYear": 1052,
@@ -493,7 +493,7 @@
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
-      "2026-12-29": 271
+      "2026-12-29": 264
     }
   },
   {
@@ -1068,17 +1068,17 @@
     "url": "$PHD",
     "icon": "$PHD_ICON",
     "slug": "private-hd",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.84%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.65%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.64%",
     "uptimeYear": "99.63%",
-    "time": 1003,
-    "timeDay": 1012,
-    "timeWeek": 2120,
-    "timeMonth": 1539,
-    "timeYear": 1065,
+    "time": 1017,
+    "timeDay": 2591,
+    "timeWeek": 2330,
+    "timeMonth": 1620,
+    "timeYear": 1081,
     "dailyMinutesDown": {
       "2026-01-11": 76,
       "2026-01-15": 37,
@@ -1141,7 +1141,8 @@
       "2026-12-01": 47,
       "2026-12-02": 45,
       "2026-12-15": 17,
-      "2026-12-23": 15
+      "2026-12-23": 15,
+      "2026-12-29": 4
     }
   },
   {
