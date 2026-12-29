@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "71.38%",
-    "uptimeWeek": "72.85%",
-    "uptimeMonth": "93.75%",
+    "uptimeDay": "71.84%",
+    "uptimeWeek": "72.81%",
+    "uptimeMonth": "93.73%",
     "uptimeYear": "99.48%",
     "time": 1038,
     "timeDay": 1010,
@@ -16,13 +16,14 @@
     "timeMonth": 1031,
     "timeYear": 1043,
     "dailyMinutesDown": {
+      "2026-12-22": 19,
       "2026-12-23": 431,
       "2026-12-24": 309,
       "2026-12-25": 459,
       "2026-12-26": 311,
       "2026-12-27": 389,
       "2026-12-28": 422,
-      "2026-12-29": 411
+      "2026-12-29": 404
     }
   },
   {
@@ -472,15 +473,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "76.61%",
-    "uptimeWeek": "79.61%",
-    "uptimeMonth": "94.45%",
+    "uptimeDay": "76.33%",
+    "uptimeWeek": "79.57%",
+    "uptimeMonth": "94.44%",
     "uptimeYear": "99.54%",
     "time": 1053,
-    "timeDay": 1007,
-    "timeWeek": 1030,
+    "timeDay": 1003,
+    "timeWeek": 1029,
     "timeMonth": 1048,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -492,7 +493,7 @@
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
-      "2026-12-29": 337
+      "2026-12-29": 341
     }
   },
   {
@@ -810,9 +811,9 @@
     "slug": "my-anona-mouse",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "94.43%",
-    "uptimeWeek": "95.16%",
-    "uptimeMonth": "94.84%",
+    "uptimeDay": "94.88%",
+    "uptimeWeek": "95.22%",
+    "uptimeMonth": "94.81%",
     "uptimeYear": "99.57%",
     "time": 953,
     "timeDay": 938,
@@ -820,7 +821,7 @@
     "timeMonth": 957,
     "timeYear": 962,
     "dailyMinutesDown": {
-      "2026-12-02": 317,
+      "2026-12-02": 337,
       "2026-12-03": 59,
       "2026-12-04": 20,
       "2026-12-05": 41,
@@ -847,7 +848,7 @@
       "2026-12-26": 24,
       "2026-12-27": 16,
       "2026-12-28": 149,
-      "2026-12-29": 79
+      "2026-12-29": 73
     }
   },
   {
@@ -1068,9 +1069,9 @@
     "slug": "private-hd",
     "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.57%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.63%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.65%",
     "uptimeYear": "99.63%",
     "time": 1020,
     "timeDay": 1980,
@@ -1139,8 +1140,7 @@
       "2026-12-01": 47,
       "2026-12-02": 45,
       "2026-12-15": 17,
-      "2026-12-23": 15,
-      "2026-12-29": 6
+      "2026-12-23": 15
     }
   },
   {
