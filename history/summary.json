@@ -7,8 +7,8 @@
     "status": "degraded",
     "uptime": "99.88%",
     "uptimeDay": "70.81%",
-    "uptimeWeek": "72.90%",
-    "uptimeMonth": "93.76%",
+    "uptimeWeek": "72.84%",
+    "uptimeMonth": "93.75%",
     "uptimeYear": "99.48%",
     "time": 1038,
     "timeDay": 1012,
@@ -22,7 +22,7 @@
       "2026-12-26": 311,
       "2026-12-27": 389,
       "2026-12-28": 422,
-      "2026-12-29": 405
+      "2026-12-29": 412
     }
   },
   {
@@ -475,12 +475,12 @@
     "status": "degraded",
     "uptime": "99.90%",
     "uptimeDay": "76.19%",
-    "uptimeWeek": "79.63%",
-    "uptimeMonth": "94.46%",
+    "uptimeWeek": "79.61%",
+    "uptimeMonth": "94.45%",
     "uptimeYear": "99.54%",
     "time": 1053,
     "timeDay": 1016,
-    "timeWeek": 1031,
+    "timeWeek": 1032,
     "timeMonth": 1049,
     "timeYear": 1052,
     "dailyMinutesDown": {
@@ -492,7 +492,7 @@
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
-      "2026-12-29": 331
+      "2026-12-29": 337
     }
   },
   {
@@ -505,9 +505,9 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.87%",
-    "uptimeYear": "89.11%",
+    "uptimeYear": "89.12%",
     "time": 749,
-    "timeDay": 279,
+    "timeDay": 438,
     "timeWeek": 265,
     "timeMonth": 1167,
     "timeYear": 802,
@@ -810,14 +810,14 @@
     "slug": "my-anona-mouse",
     "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "94.63%",
-    "uptimeWeek": "95.16%",
-    "uptimeMonth": "94.85%",
+    "uptimeDay": "94.22%",
+    "uptimeWeek": "95.13%",
+    "uptimeMonth": "94.84%",
     "uptimeYear": "99.57%",
     "time": 952,
     "timeDay": 941,
     "timeWeek": 944,
-    "timeMonth": 956,
+    "timeMonth": 957,
     "timeYear": 962,
     "dailyMinutesDown": {
       "2026-12-02": 317,
@@ -847,7 +847,7 @@
       "2026-12-26": 24,
       "2026-12-27": 16,
       "2026-12-28": 149,
-      "2026-12-29": 77
+      "2026-12-29": 82
     }
   },
   {
@@ -983,16 +983,16 @@
     "url": "$OPS",
     "icon": "$OPS_ICON",
     "slug": "orpheus",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.88%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.07%",
     "time": 1040,
-    "timeDay": 980,
-    "timeWeek": 939,
-    "timeMonth": 1031,
+    "timeDay": 963,
+    "timeWeek": 937,
+    "timeMonth": 1030,
     "timeYear": 1070,
     "dailyMinutesDown": {
       "2026-07-16": 45,
@@ -1059,7 +1059,7 @@
       "2026-11-30": 16,
       "2026-12-14": 15,
       "2026-12-22": 18,
-      "2026-12-29": 4
+      "2026-12-29": 6
     }
   },
   {
@@ -1067,17 +1067,17 @@
     "url": "$PHD",
     "icon": "$PHD_ICON",
     "slug": "private-hd",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.64%",
+    "uptimeDay": "99.57%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.63%",
     "uptimeYear": "99.63%",
     "time": 1018,
-    "timeDay": 2296,
-    "timeWeek": 2288,
-    "timeMonth": 1611,
-    "timeYear": 1080,
+    "timeDay": 2140,
+    "timeWeek": 2261,
+    "timeMonth": 1604,
+    "timeYear": 1079,
     "dailyMinutesDown": {
       "2026-01-11": 76,
       "2026-01-15": 37,
@@ -1141,7 +1141,7 @@
       "2026-12-02": 45,
       "2026-12-15": 17,
       "2026-12-23": 15,
-      "2026-12-29": 4
+      "2026-12-29": 6
     }
   },
   {
