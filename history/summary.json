@@ -473,14 +473,14 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "76.86%",
-    "uptimeWeek": "79.25%",
-    "uptimeMonth": "94.45%",
+    "uptimeDay": "77.09%",
+    "uptimeWeek": "79.29%",
+    "uptimeMonth": "94.46%",
     "uptimeYear": "99.54%",
     "time": 1053,
-    "timeDay": 1019,
+    "timeDay": 1021,
     "timeWeek": 1032,
     "timeMonth": 1049,
     "timeYear": 1052,
@@ -493,7 +493,7 @@
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
-      "2026-12-29": 317
+      "2026-12-29": 313
     }
   },
   {
@@ -698,7 +698,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "93.42%",
-    "uptimeYear": "97.89%",
+    "uptimeYear": "97.90%",
     "time": 1125,
     "timeDay": 839,
     "timeWeek": 823,
@@ -929,7 +929,7 @@
     "time": 2029,
     "timeDay": 3061,
     "timeWeek": 1275,
-    "timeMonth": 1394,
+    "timeMonth": 1232,
     "timeYear": 2149,
     "dailyMinutesDown": {
       "2026-03-23": 86,
@@ -986,17 +986,17 @@
     "slug": "orpheus",
     "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "99.07%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.06%",
     "time": 1040,
     "timeDay": 960,
     "timeWeek": 944,
     "timeMonth": 1031,
     "timeYear": 1070,
     "dailyMinutesDown": {
-      "2026-07-16": 45,
+      "2026-07-16": 97,
       "2026-07-18": 68,
       "2026-07-19": 131,
       "2026-07-21": 287,
@@ -1059,8 +1059,7 @@
       "2026-11-12": 15,
       "2026-11-30": 16,
       "2026-12-14": 15,
-      "2026-12-22": 18,
-      "2026-12-29": 5
+      "2026-12-22": 18
     }
   },
   {
