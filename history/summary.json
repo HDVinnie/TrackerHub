@@ -4,25 +4,25 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "62.59%",
-    "uptimeWeek": "72.27%",
-    "uptimeMonth": "93.62%",
+    "uptimeDay": "62.72%",
+    "uptimeWeek": "72.54%",
+    "uptimeMonth": "93.68%",
     "uptimeYear": "99.47%",
     "time": 1037,
-    "timeDay": 1009,
-    "timeWeek": 1016,
-    "timeMonth": 1030,
+    "timeDay": 1014,
+    "timeWeek": 1017,
+    "timeMonth": 1026,
     "timeYear": 1042,
     "dailyMinutesDown": {
-      "2026-12-24": 273,
+      "2026-12-24": 241,
       "2026-12-25": 459,
       "2026-12-26": 311,
       "2026-12-27": 389,
       "2026-12-28": 422,
       "2026-12-29": 409,
-      "2026-12-30": 529
+      "2026-12-30": 534
     }
   },
   {
@@ -478,9 +478,9 @@
     "uptimeMonth": "94.52%",
     "uptimeYear": "99.54%",
     "time": 1051,
-    "timeDay": 1014,
-    "timeWeek": 1031,
-    "timeMonth": 1048,
+    "timeDay": 1018,
+    "timeWeek": 1032,
+    "timeMonth": 1049,
     "timeYear": 1051,
     "dailyMinutesDown": {
       "2026-12-23": 373,
@@ -620,9 +620,9 @@
     "slug": "gazelle-games",
     "status": "down",
     "uptime": "99.26%",
-    "uptimeDay": "74.05%",
-    "uptimeWeek": "96.29%",
-    "uptimeMonth": "98.92%",
+    "uptimeDay": "73.39%",
+    "uptimeWeek": "96.20%",
+    "uptimeMonth": "98.90%",
     "uptimeYear": "98.71%",
     "time": 1366,
     "timeDay": 589,
@@ -681,7 +681,7 @@
       "2026-11-15": 51,
       "2026-11-30": 15,
       "2026-12-17": 101,
-      "2026-12-30": 374
+      "2026-12-30": 384
     }
   },
   {
@@ -759,7 +759,7 @@
     "timeDay": 273,
     "timeWeek": 227,
     "timeMonth": 1408,
-    "timeYear": 1346,
+    "timeYear": 1347,
     "dailyMinutesDown": {
       "2026-02-27": 69,
       "2026-02-28": 43,
@@ -987,7 +987,7 @@
     "uptimeMonth": "99.89%",
     "uptimeYear": "99.06%",
     "time": 1041,
-    "timeDay": 943,
+    "timeDay": 972,
     "timeWeek": 919,
     "timeMonth": 1032,
     "timeYear": 1070,
@@ -1288,7 +1288,7 @@
     "time": 953,
     "timeDay": 1000,
     "timeWeek": 838,
-    "timeMonth": 994,
+    "timeMonth": 936,
     "timeYear": 983,
     "dailyMinutesDown": {
       "2026-08-09": 36,
