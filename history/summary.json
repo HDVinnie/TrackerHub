@@ -4,12 +4,12 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "62.93%",
-    "uptimeWeek": "72.09%",
-    "uptimeMonth": "93.58%",
-    "uptimeYear": "99.46%",
+    "uptimeDay": "63.73%",
+    "uptimeWeek": "72.20%",
+    "uptimeMonth": "93.60%",
+    "uptimeYear": "99.47%",
     "time": 1039,
     "timeDay": 1016,
     "timeWeek": 1014,
@@ -22,7 +22,7 @@
       "2026-12-28": 422,
       "2026-12-29": 409,
       "2026-12-30": 583,
-      "2026-12-31": 264
+      "2026-12-31": 253
     }
   },
   {
@@ -472,17 +472,17 @@
     "slug": "desi-torrents",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "68.09%",
-    "uptimeWeek": "78.56%",
-    "uptimeMonth": "94.53%",
+    "uptimeDay": "68.91%",
+    "uptimeWeek": "78.68%",
+    "uptimeMonth": "94.52%",
     "uptimeYear": "99.54%",
     "time": 1053,
-    "timeDay": 1021,
+    "timeDay": 1013,
     "timeWeek": 1032,
     "timeMonth": 1047,
     "timeYear": 1051,
     "dailyMinutesDown": {
-      "2026-12-23": 100,
+      "2026-12-23": 117,
       "2026-12-24": 218,
       "2026-12-25": 336,
       "2026-12-26": 139,
@@ -490,7 +490,7 @@
       "2026-12-28": 293,
       "2026-12-29": 328,
       "2026-12-30": 432,
-      "2026-12-31": 236
+      "2026-12-31": 224
     }
   },
   {
@@ -619,7 +619,7 @@
     "slug": "gazelle-games",
     "status": "up",
     "uptime": "99.25%",
-    "uptimeDay": "53.26%",
+    "uptimeDay": "53.72%",
     "uptimeWeek": "92.45%",
     "uptimeMonth": "98.03%",
     "uptimeYear": "98.64%",
@@ -1203,7 +1203,7 @@
     "slug": "redacted",
     "status": "up",
     "uptime": "98.17%",
-    "uptimeDay": "78.09%",
+    "uptimeDay": "78.54%",
     "uptimeWeek": "95.34%",
     "uptimeMonth": "96.70%",
     "uptimeYear": "96.34%",
@@ -1374,7 +1374,7 @@
     "uptimeYear": "99.77%",
     "time": 1117,
     "timeDay": 180,
-    "timeWeek": 2713,
+    "timeWeek": 2818,
     "timeMonth": 2742,
     "timeYear": 1257,
     "dailyMinutesDown": {
