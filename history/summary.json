@@ -4,15 +4,15 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "64.33%",
-    "uptimeWeek": "72.00%",
-    "uptimeMonth": "93.56%",
+    "uptimeDay": "65.73%",
+    "uptimeWeek": "72.07%",
+    "uptimeMonth": "93.57%",
     "uptimeYear": "99.46%",
     "time": 1039,
-    "timeDay": 1012,
-    "timeWeek": 1014,
+    "timeDay": 1015,
+    "timeWeek": 1015,
     "timeMonth": 1030,
     "timeYear": 1042,
     "dailyMinutesDown": {
@@ -22,7 +22,7 @@
       "2026-12-28": 422,
       "2026-12-29": 409,
       "2026-12-30": 583,
-      "2026-12-31": 371
+      "2026-12-31": 364
     }
   },
   {
@@ -39,7 +39,7 @@
     "time": 3733,
     "timeDay": 607,
     "timeWeek": 498,
-    "timeMonth": 1720,
+    "timeMonth": 1753,
     "timeYear": 3778,
     "dailyMinutesDown": {
       "2026-01-02": 1376,
@@ -470,19 +470,18 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.90%",
-    "uptimeDay": "69.21%",
-    "uptimeWeek": "78.26%",
-    "uptimeMonth": "94.55%",
+    "uptimeDay": "69.90%",
+    "uptimeWeek": "78.28%",
+    "uptimeMonth": "94.61%",
     "uptimeYear": "99.55%",
     "time": 1052,
-    "timeDay": 1011,
-    "timeWeek": 1034,
+    "timeDay": 1016,
+    "timeWeek": 1033,
     "timeMonth": 1047,
     "timeYear": 1051,
     "dailyMinutesDown": {
-      "2026-12-23": 26,
       "2026-12-24": 218,
       "2026-12-25": 336,
       "2026-12-26": 139,
@@ -490,7 +489,7 @@
       "2026-12-28": 293,
       "2026-12-29": 328,
       "2026-12-30": 432,
-      "2026-12-31": 304
+      "2026-12-31": 306
     }
   },
   {
@@ -810,8 +809,8 @@
     "uptimeMonth": "94.94%",
     "uptimeYear": "99.58%",
     "time": 952,
-    "timeDay": 962,
-    "timeWeek": 944,
+    "timeDay": 961,
+    "timeWeek": 943,
     "timeMonth": 956,
     "timeYear": 962,
     "dailyMinutesDown": {
@@ -925,7 +924,7 @@
     "time": 2029,
     "timeDay": 301,
     "timeWeek": 1264,
-    "timeMonth": 1161,
+    "timeMonth": 1163,
     "timeYear": 2140,
     "dailyMinutesDown": {
       "2026-03-23": 86,
