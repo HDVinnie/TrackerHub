@@ -6,9 +6,9 @@
     "slug": "aither",
     "status": "degraded",
     "uptime": "99.88%",
-    "uptimeDay": "72.05%",
-    "uptimeWeek": "72.26%",
-    "uptimeMonth": "93.62%",
+    "uptimeDay": "71.53%",
+    "uptimeWeek": "72.19%",
+    "uptimeMonth": "93.60%",
     "uptimeYear": "99.47%",
     "time": 1038,
     "timeDay": 1014,
@@ -23,7 +23,7 @@
       "2026-12-29": 409,
       "2026-12-30": 583,
       "2026-12-31": 479,
-      "2027-01-01": 73
+      "2027-01-01": 80
     }
   },
   {
@@ -470,15 +470,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "80.48%",
-    "uptimeWeek": "78.42%",
-    "uptimeMonth": "94.58%",
+    "uptimeDay": "80.09%",
+    "uptimeWeek": "78.37%",
+    "uptimeMonth": "94.57%",
     "uptimeYear": "99.55%",
     "time": 1051,
-    "timeDay": 999,
-    "timeWeek": 1029,
+    "timeDay": 1001,
+    "timeWeek": 1028,
     "timeMonth": 1046,
     "timeYear": 1050,
     "dailyMinutesDown": {
@@ -490,7 +490,7 @@
       "2026-12-29": 328,
       "2026-12-30": 432,
       "2026-12-31": 360,
-      "2027-01-01": 74
+      "2027-01-01": 79
     }
   },
   {
@@ -1070,7 +1070,7 @@
     "uptimeYear": "99.63%",
     "time": 1037,
     "timeDay": 2133,
-    "timeWeek": 2060,
+    "timeWeek": 1597,
     "timeMonth": 1608,
     "timeYear": 1086,
     "dailyMinutesDown": {
@@ -1277,19 +1277,19 @@
     "url": "$SC",
     "icon": "$SC_ICON",
     "slug": "secret-cinema",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.02%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "96.07%",
-    "time": 954,
-    "timeDay": 1256,
-    "timeWeek": 972,
-    "timeMonth": 961,
-    "timeYear": 984,
+    "time": 955,
+    "timeDay": 1470,
+    "timeWeek": 1049,
+    "timeMonth": 982,
+    "timeYear": 985,
     "dailyMinutesDown": {
-      "2026-08-09": 36,
+      "2026-08-09": 15,
       "2026-08-13": 56,
       "2026-08-14": 23,
       "2026-08-17": 45,
@@ -1356,7 +1356,8 @@
       "2026-11-23": 36,
       "2026-11-26": 16,
       "2026-12-02": 21,
-      "2026-12-09": 25
+      "2026-12-09": 25,
+      "2027-01-01": 3
     }
   },
   {
