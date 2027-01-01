@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "71.50%",
-    "uptimeWeek": "72.19%",
-    "uptimeMonth": "93.60%",
-    "uptimeYear": "99.47%",
+    "uptimeDay": "70.81%",
+    "uptimeWeek": "72.09%",
+    "uptimeMonth": "93.58%",
+    "uptimeYear": "99.46%",
     "time": 1037,
-    "timeDay": 1012,
+    "timeDay": 1008,
     "timeWeek": 1013,
     "timeMonth": 1025,
     "timeYear": 1042,
@@ -23,7 +23,7 @@
       "2026-12-29": 409,
       "2026-12-30": 583,
       "2026-12-31": 479,
-      "2027-01-01": 62
+      "2027-01-01": 72
     }
   },
   {
@@ -470,15 +470,15 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "78.54%",
-    "uptimeWeek": "78.07%",
-    "uptimeMonth": "94.56%",
+    "uptimeDay": "77.92%",
+    "uptimeWeek": "78.01%",
+    "uptimeMonth": "94.54%",
     "uptimeYear": "99.55%",
     "time": 1050,
-    "timeDay": 1015,
-    "timeWeek": 1031,
+    "timeDay": 1004,
+    "timeWeek": 1029,
     "timeMonth": 1046,
     "timeYear": 1051,
     "dailyMinutesDown": {
@@ -490,7 +490,7 @@
       "2026-12-29": 328,
       "2026-12-30": 432,
       "2026-12-31": 360,
-      "2027-01-01": 63
+      "2027-01-01": 72
     }
   },
   {
@@ -801,15 +801,15 @@
     "url": "$MAM",
     "icon": "$MAM_ICON",
     "slug": "my-anona-mouse",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "97.20%",
-    "uptimeWeek": "96.10%",
-    "uptimeMonth": "94.97%",
+    "uptimeDay": "96.65%",
+    "uptimeWeek": "96.02%",
+    "uptimeMonth": "94.95%",
     "uptimeYear": "99.58%",
     "time": 953,
-    "timeDay": 973,
-    "timeWeek": 946,
+    "timeDay": 969,
+    "timeWeek": 945,
     "timeMonth": 956,
     "timeYear": 962,
     "dailyMinutesDown": {
@@ -843,7 +843,7 @@
       "2026-12-29": 73,
       "2026-12-30": 51,
       "2026-12-31": 38,
-      "2027-01-01": 3
+      "2027-01-01": 10
     }
   },
   {
