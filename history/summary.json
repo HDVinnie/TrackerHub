@@ -4,14 +4,14 @@
     "url": "$AIH",
     "icon": "$AIH_ICON",
     "slug": "aither",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "78.60%",
-    "uptimeWeek": "72.95%",
-    "uptimeMonth": "93.78%",
+    "uptimeDay": "77.76%",
+    "uptimeWeek": "72.83%",
+    "uptimeMonth": "93.75%",
     "uptimeYear": "99.48%",
     "time": 1039,
-    "timeDay": 1016,
+    "timeDay": 1012,
     "timeWeek": 1009,
     "timeMonth": 1024,
     "timeYear": 1042,
@@ -22,7 +22,7 @@
       "2026-12-29": 409,
       "2026-12-30": 583,
       "2026-12-31": 479,
-      "2027-01-01": 191
+      "2027-01-01": 204
     }
   },
   {
@@ -470,16 +470,16 @@
     "url": "$DST",
     "icon": "$DST_ICON",
     "slug": "desi-torrents",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "84.34%",
-    "uptimeWeek": "79.06%",
-    "uptimeMonth": "94.55%",
-    "uptimeYear": "99.55%",
+    "uptimeDay": "83.60%",
+    "uptimeWeek": "78.95%",
+    "uptimeMonth": "94.53%",
+    "uptimeYear": "99.54%",
     "time": 1052,
-    "timeDay": 993,
+    "timeDay": 988,
     "timeWeek": 1024,
-    "timeMonth": 1046,
+    "timeMonth": 1045,
     "timeYear": 1050,
     "dailyMinutesDown": {
       "2026-12-24": 18,
@@ -490,7 +490,7 @@
       "2026-12-29": 328,
       "2026-12-30": 432,
       "2026-12-31": 360,
-      "2027-01-01": 171
+      "2027-01-01": 182
     }
   },
   {
@@ -692,7 +692,7 @@
     "uptime": "98.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "94.52%",
+    "uptimeMonth": "94.54%",
     "uptimeYear": "98.34%",
     "time": 1127,
     "timeDay": 786,
@@ -756,7 +756,7 @@
     "timeDay": 186,
     "timeWeek": 225,
     "timeMonth": 1369,
-    "timeYear": 1344,
+    "timeYear": 1345,
     "dailyMinutesDown": {
       "2026-02-27": 69,
       "2026-02-28": 43,
@@ -1372,7 +1372,7 @@
     "uptimeYear": "99.77%",
     "time": 1123,
     "timeDay": 1226,
-    "timeWeek": 1263,
+    "timeWeek": 1269,
     "timeMonth": 2767,
     "timeYear": 1258,
     "dailyMinutesDown": {
