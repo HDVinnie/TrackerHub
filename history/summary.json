@@ -6,7 +6,7 @@
     "slug": "aither",
     "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "68.83%",
+    "uptimeDay": "69.17%",
     "uptimeWeek": "72.05%",
     "uptimeMonth": "93.57%",
     "uptimeYear": "99.46%",
@@ -471,17 +471,17 @@
     "slug": "desi-torrents",
     "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "76.02%",
-    "uptimeWeek": "77.57%",
-    "uptimeMonth": "94.40%",
+    "uptimeDay": "77.23%",
+    "uptimeWeek": "77.74%",
+    "uptimeMonth": "94.36%",
     "uptimeYear": "99.53%",
     "time": 1052,
     "timeDay": 1054,
     "timeWeek": 1019,
-    "timeMonth": 1047,
+    "timeMonth": 1046,
     "timeYear": 1050,
     "dailyMinutesDown": {
-      "2026-12-25": 114,
+      "2026-12-25": 143,
       "2026-12-26": 139,
       "2026-12-27": 312,
       "2026-12-28": 293,
@@ -489,7 +489,7 @@
       "2026-12-30": 432,
       "2026-12-31": 360,
       "2027-01-01": 242,
-      "2027-01-02": 232
+      "2027-01-02": 220
     }
   },
   {
@@ -691,7 +691,7 @@
     "uptime": "98.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.21%",
+    "uptimeMonth": "97.22%",
     "uptimeYear": "98.53%",
     "time": 1128,
     "timeDay": 939,
@@ -1202,7 +1202,7 @@
     "uptime": "98.17%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "95.34%",
-    "uptimeMonth": "97.31%",
+    "uptimeMonth": "97.32%",
     "uptimeYear": "96.34%",
     "time": 1463,
     "timeDay": 555,
@@ -1363,17 +1363,17 @@
     "url": "$TL",
     "icon": "$TL_ICON",
     "slug": "torrent-leech",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.30%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "98.35%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "98.34%",
     "uptimeYear": "99.77%",
     "time": 1125,
-    "timeDay": 1589,
-    "timeWeek": 1337,
-    "timeMonth": 2765,
-    "timeYear": 1258,
+    "timeDay": 1371,
+    "timeWeek": 1293,
+    "timeMonth": 2742,
+    "timeYear": 1256,
     "dailyMinutesDown": {
       "2026-01-16": 51,
       "2026-01-18": 36,
@@ -1393,7 +1393,7 @@
       "2026-12-19": 18,
       "2026-12-21": 17,
       "2026-12-27": 16,
-      "2027-01-02": 3
+      "2027-01-02": 6
     }
   }
 ]
